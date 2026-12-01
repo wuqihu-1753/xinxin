@@ -1,0 +1,23 @@
+{
+  "old": "07-XXX主题信息图形设计",
+  "new": "08-XXX主题信息图形设计",
+  "files_preserved": 791,
+  "moved_files": 38,
+  "updated_files": [
+    "CHANGELOG.md",
+    "README.md",
+    "00-信息图形设计链路/02-九阶段设计流程规范.md",
+    "00-信息图形设计链路/README.md",
+    "05-Gestalt视觉组织原则/原研究导航.md",
+    "06-VSCF视觉风格克隆/README.md",
+    "07-XXX主题信息图形设计/README.md",
+    "07-信息轮盘测定/README.md",
+    "99-信息图形设计项目/README.md",
+    ".github/workflows/knowledge-base-check.yml",
+    "03-ISOTYPE信息图/04-设计实践/README.md",
+    "05-Gestalt视觉组织原则/04-设计实践经验汇编/Gestalt与信息轮盘关系.md"
+  ],
+  "missing": [],
+  "unexpected_changes": [],
+  "remaining_old_local_references": []
+}

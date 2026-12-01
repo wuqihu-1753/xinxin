@@ -1,7 +1,18 @@
-# 04｜统计图形分析
+# 04｜统计图形
 
-参照[参考仓库04](https://github.com/fengbaifan/Infographic-Style-Repository/tree/main/04-统计图形分析)，以数据结构→统计聚合计算→图形变量需求→视觉编码→适用边界分析信息图借用的图表，不等同于01五种数据组织逻辑，也不等同于03 ISOTYPE方法。
+当前规范依据参考版本 `2abe5e6da4ee` 全面适配；本库已有研究、案例和素材完整保留。
 
-本仓库保留已有的**11份RAWGraphs深入研究**，统一归档到[RAWGraphs源码与风格研究](./RAWGraphs源码与风格研究/00-研究总览与阅读导航.md)：包括App架构、字段映射、32项注册图表（基于指定源码版本）、数据机制、风格、导出与核验证据。参考仓库04本身仅有初始化README，本库保留原研究而非删减。
+[适配边界](../00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/06-%E6%9C%AC%E5%BA%93%E9%80%82%E9%85%8D%E4%B8%8E%E5%88%86%E7%B1%BB%E8%BE%B9%E7%95%8C.md) · [全库导航](../README.md)
 
-源码依据：[RAWGraphs App](https://github.com/rawgraphs/rawgraphs-app) · [Charts](https://github.com/rawgraphs/rawgraphs-charts) · [Core](https://github.com/rawgraphs/rawgraphs-core)。
+## 当前规范与工具
+
+- [00-统计图形分析说明](00-%E7%BB%9F%E8%AE%A1%E5%9B%BE%E5%BD%A2%E5%88%86%E6%9E%90%E8%AF%B4%E6%98%8E.md)
+- [01-统计图形数据模型与编码机制](01-%E7%BB%9F%E8%AE%A1%E5%9B%BE%E5%BD%A2%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B%E4%B8%8E%E7%BC%96%E7%A0%81%E6%9C%BA%E5%88%B6.md)
+- [02-31种统计图形全目录与选型映射表](02-31%E7%A7%8D%E7%BB%9F%E8%AE%A1%E5%9B%BE%E5%BD%A2%E5%85%A8%E7%9B%AE%E5%BD%95%E4%B8%8E%E9%80%89%E5%9E%8B%E6%98%A0%E5%B0%84%E8%A1%A8.md)
+- [03-统计图形实战应用与变体汇编](03-%E7%BB%9F%E8%AE%A1%E5%9B%BE%E5%BD%A2%E5%AE%9E%E6%88%98%E5%BA%94%E7%94%A8%E4%B8%8E%E5%8F%98%E4%BD%93%E6%B1%87%E7%BC%96.md)
+
+[本库11篇RAWGraphs源码与风格研究](RAWGraphs源码与风格研究/00-研究总览与阅读导航.md)。参考库现在已有数据模型、31图表选型和变体规范；旧文“仅初始化”已过时。
+
+## 本库原入口与研究记录
+
+[完整修订前README](../%E4%BF%AE%E8%AE%A2%E8%AE%B0%E5%BD%95/20261201-%E5%85%A8%E9%9D%A2%E4%BF%AE%E8%AE%A2/%E5%8E%9F%E6%96%87%E4%BB%B6/04-%E7%BB%9F%E8%AE%A1%E5%9B%BE%E5%BD%A2%E5%88%86%E6%9E%90/README.md)。

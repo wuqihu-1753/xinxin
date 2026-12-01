@@ -1,0 +1,13 @@
+# 99｜实际设计项目
+
+当前规范依据参考版本 `2abe5e6da4ee` 全面适配；本库已有研究、案例和素材完整保留。
+
+[适配边界](../00-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%93%BE%E8%B7%AF/05-%E6%9C%AC%E5%BA%93%E9%80%82%E9%85%8D%E4%B8%8E%E5%88%86%E7%B1%BB%E8%BE%B9%E7%95%8C.md) · [全库导航](../README.md)
+
+## 当前规范与工具
+
+- [00-项目索引与建档规范](00-%E9%A1%B9%E7%9B%AE%E7%B4%A2%E5%BC%95%E4%B8%8E%E5%BB%BA%E6%A1%A3%E8%A7%84%E8%8C%83.md)
+
+## 本库原入口与研究记录
+
+[完整修订前README](../%E4%BF%AE%E8%AE%A2%E8%AE%B0%E5%BD%95/20261201-%E5%85%A8%E9%9D%A2%E4%BF%AE%E8%AE%A2/%E5%8E%9F%E6%96%87%E4%BB%B6/99-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%A1%B9%E7%9B%AE/README.md)。

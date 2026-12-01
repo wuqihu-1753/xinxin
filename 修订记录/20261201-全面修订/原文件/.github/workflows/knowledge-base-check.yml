@@ -1,0 +1,33 @@
+name: Knowledge base structure check
+on:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check seven top-level research modules and topic design stages
+        run: |
+          test -f README.md
+          test -f CHANGELOG.md
+          test -d '01-信息图形数据逻辑'
+          test -d '02-信息图形类型案例'
+          test -d '03-ISOTYPE信息图'
+          test -f '03-ISOTYPE信息图/README.md'
+          test -d '04-统计图形分析'
+          test -f '04-统计图形分析/README.md'
+          test -d '05-Gestalt视觉组织原则'
+          test -f '05-Gestalt视觉组织原则/README.md'
+          test -d '06-VSCF视觉风格克隆'
+          test -f '06-VSCF视觉风格克隆/README.md'
+          test -f '06-VSCF视觉风格克隆/AI视觉风格克隆体系说明文档_VSCF.md'
+          test -d '08-XXX主题信息图形设计'
+          test -f '08-XXX主题信息图形设计/README.md'
+          for s in '01-前期调研' '02-主题内容分析' '03-数据搜集' '04-基础数据集构建' '05-叙事框架搭建' '06-视觉编码' '07-信息轮盘测试' '08-设计实施'; do
+            test -f "08-XXX主题信息图形设计/$s/README.md"
+          done
+          test -f '08-XXX主题信息图形设计/04-基础数据集构建/01-规范化数据表/基础数据表模板.csv'
+          test -f '08-XXX主题信息图形设计/04-基础数据集构建/02-数据字典与溯源/字段字典模板.csv'
+          test ! -e '06-XXX主题信息图形设计'
+          test ! -e '07-VSCF视觉风格克隆'

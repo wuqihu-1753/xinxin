@@ -22,12 +22,18 @@ jobs:
           test -d '06-VSCF视觉风格克隆'
           test -f '06-VSCF视觉风格克隆/README.md'
           test -f '06-VSCF视觉风格克隆/AI视觉风格克隆体系说明文档_VSCF.md'
-          test -d '07-XXX主题信息图形设计'
-          test -f '07-XXX主题信息图形设计/README.md'
+          test -d '08-XXX主题信息图形设计'
+          test -f '08-XXX主题信息图形设计/README.md'
           for s in '01-前期调研' '02-主题内容分析' '03-数据搜集' '04-基础数据集构建' '05-叙事框架搭建' '06-视觉编码' '07-信息轮盘测试' '08-设计实施'; do
-            test -f "07-XXX主题信息图形设计/$s/README.md"
+            test -f "08-XXX主题信息图形设计/$s/README.md"
           done
-          test -f '07-XXX主题信息图形设计/04-基础数据集构建/01-规范化数据表/基础数据表模板.csv'
-          test -f '07-XXX主题信息图形设计/04-基础数据集构建/02-数据字典与溯源/字段字典模板.csv'
+          test -f '08-XXX主题信息图形设计/04-基础数据集构建/01-规范化数据表/基础数据表模板.csv'
+          test -f '08-XXX主题信息图形设计/04-基础数据集构建/02-数据字典与溯源/字段字典模板.csv'
           test ! -e '06-XXX主题信息图形设计'
           test ! -e '07-VSCF视觉风格克隆'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check current links and preserved research
+        run: python 维护工具/check_knowledge_base.py
