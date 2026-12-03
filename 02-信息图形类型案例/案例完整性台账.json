@@ -882,5 +882,19 @@
     "dictionary": true,
     "v4_review": "已规范概览与数据血缘；L0和人工终评仍待核",
     "legacy_files_removed": true
+  },
+  {
+    "id": "CASE-0065",
+    "name": "CASE-0065-石油主题混合图表元素",
+    "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0065-石油主题混合图表元素",
+    "tag": "01-混合型-Mixed-Charts",
+    "images": 1,
+    "csv_rows": 10,
+    "csv_error": null,
+    "analysis": true,
+    "source": true,
+    "dictionary": true,
+    "v4_review": "L1 图面标签转录；L0、统计分母和人工轮盘待核",
+    "legacy_files_removed": true
   }
 ]

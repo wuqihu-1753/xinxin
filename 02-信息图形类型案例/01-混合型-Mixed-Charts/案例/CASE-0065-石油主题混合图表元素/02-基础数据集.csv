@@ -1,0 +1,11 @@
+record_id,module_id,display_order,label_value,unit,denominator_status,evidence_status,source_reference
+P01,right_ring,1,25,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P02,right_ring,2,43,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P03,right_ring,3,50,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P04,right_ring,4,63,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P05,right_ring,5,12,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P06,lower_droplet,1,100,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P07,lower_droplet,2,12,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P08,lower_droplet,3,50,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P09,lower_droplet,4,87,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
+P10,lower_droplet,5,43,%,未给出,E1：图面可见；统计意义E0,OIL-Infographic-Elements.jpg
