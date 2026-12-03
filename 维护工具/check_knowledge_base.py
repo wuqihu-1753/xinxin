@@ -33,7 +33,11 @@ if len(set(ids))!=len(ids):errors.append(['duplicate case id'])
 baseline_case_count=len({str(Path(p).parent) for p in protected if '/案例/CASE-' in p and p.endswith('/分析.md')})
 if len(cases)<baseline_case_count:errors.append(['case count decreased'])
 for folder in ['00-信息图形设计链路','01-信息图形数据逻辑','02-信息图形类型案例','03-ISOTYPE信息图','04-统计图形分析','05-Gestalt视觉组织原则','06-VSCF视觉风格克隆','07-信息轮盘测定','08-XXX主题信息图形设计','99-信息图形设计项目']:
-    if not (R/folder/'README.md').is_file():errors.append(['missing module navigation',folder])
+    if folder=='00-信息图形设计链路':
+        actual=sorted(p.name for p in (R/folder).iterdir() if p.is_file())
+        expected=['01-跨系统配合链路.md','02-九阶段设计流程规范.md','03-设计规范与数字资产前置原则.md','04-网页版大模型案例分析学生引导.md','05-全局术语与系统边界速查.md']
+        if actual!=expected: errors.append(['00 must contain exactly five documents', actual])
+    elif not (R/folder/'README.md').is_file():errors.append(['missing module navigation',folder])
 if (R/'07-XXX主题信息图形设计').exists():errors.append(['old topic number exists'])
 for n in range(1,14):
     if not list((R/'05-Gestalt视觉组织原则/01-规则库').glob(f'G{n:02}-*.md')):errors.append(['missing Gestalt rule',n])

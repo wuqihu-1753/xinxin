@@ -10,6 +10,11 @@ jobs:
       - name: Check seven top-level research modules and topic design stages
         run: |
           test -f README.md
+          test -d '00-信息图形设计链路'
+          test "$(find '00-信息图形设计链路' -maxdepth 1 -type f | wc -l | tr -d ' ')" -eq 5
+          for i in '01-跨系统配合链路.md' '02-九阶段设计流程规范.md' '03-设计规范与数字资产前置原则.md' '04-网页版大模型案例分析学生引导.md' '05-全局术语与系统边界速查.md'; do
+            test -f "00-信息图形设计链路/$i"
+          done
           test -f CHANGELOG.md
           test -d '01-信息图形数据逻辑'
           test -d '02-信息图形类型案例'
