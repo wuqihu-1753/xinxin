@@ -52,19 +52,6 @@
     "v4_review": "2026-12-03 用户确认改为流程图型；原图及数据保持，人工评分未执行"
   },
   {
-    "id": "CASE-0046",
-    "name": "CASE-0046-宫崎骏作品与人生主题",
-    "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0046-宫崎骏作品与人生主题",
-    "tag": "01-混合型-Mixed-Charts",
-    "images": 1,
-    "csv_rows": 11,
-    "csv_error": null,
-    "analysis": true,
-    "source": true,
-    "dictionary": true,
-    "v4_review": "本轮未逐图重判，人工评分未执行"
-  },
-  {
     "id": "CASE-0049",
     "name": "CASE-0049-摩天楼高度与建设展望",
     "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0049-摩天楼高度与建设展望",
