@@ -1,0 +1,4 @@
+marker_id,marker_type,region,description,evidence_status
+M01,title,top,two-line heading,visual_observation
+M02,symbol_grid,middle,eight-column catalogue,visual_observation
+M03,source_mark,bottom-right,Electronics Hub,visual_observation

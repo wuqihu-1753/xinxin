@@ -1,0 +1,6 @@
+marker_id,marker_type,region,description,evidence_status
+M01,title,upper-left,A world of tastes,visual_observation
+M02,legend_example,upper-right,ring examples,visual_observation
+M03,grid,center,15 columns x 10 rows,visual_observation
+M04,distribution,lower-left,axis-like dot display,visual_observation
+M05,map,lower-right,world map,visual_observation

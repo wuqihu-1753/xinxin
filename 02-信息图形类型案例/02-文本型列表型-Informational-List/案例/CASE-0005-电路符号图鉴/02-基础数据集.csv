@@ -1,1 +1,9 @@
-item_id,item_name,category_id,source_id
+item_id,item_name,row_index,column_index,evidence_status
+E01,Wires,1,1,direct_visual
+E02,Connected Wires,1,2,direct_visual
+E03,Unconnected Wires,1,3,direct_visual
+E04,Input Bus Line,1,4,direct_visual
+E05,Output Bus Line,1,5,direct_visual
+E06,Terminal,1,6,direct_visual
+E07,Bus Line,1,7,direct_visual
+E08,AC Supply,1,8,direct_visual
