@@ -49,7 +49,8 @@
     "analysis": true,
     "source": true,
     "dictionary": true,
-    "v4_review": "2026-12-03 用户确认改为流程图型；原图及数据保持，人工评分未执行"
+    "v4_review": "原图直接阅读；新版主表已补录；像素测量/人工终评待核",
+    "v4_csv_rows": 14
   },
   {
     "id": "CASE-0049",
@@ -244,7 +245,8 @@
     "analysis": true,
     "source": true,
     "dictionary": true,
-    "v4_review": "本轮未逐图重判，人工评分未执行"
+    "v4_review": "原图直接阅读；新版主表已补录；像素测量/人工终评待核",
+    "v4_csv_rows": 16
   },
   {
     "id": "CASE-0014",
