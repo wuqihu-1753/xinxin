@@ -40,16 +40,16 @@
   },
   {
     "id": "CASE-0033",
-    "name": "CASE-0033-鸡与蛋生命周期混合信息图",
-    "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/CASE-0033-鸡与蛋生命周期混合信息图",
-    "tag": "01-混合型-Mixed-Charts",
+    "name": "CASE-0033-鸡与蛋生命周期",
+    "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-0033-鸡与蛋生命周期",
+    "tag": "05-流程图型-Process",
     "images": 1,
     "csv_rows": 0,
     "csv_error": null,
     "analysis": true,
     "source": true,
     "dictionary": true,
-    "v4_review": "本轮未逐图重判，人工评分未执行"
+    "v4_review": "2026-12-03 用户确认改为流程图型；原图及数据保持，人工评分未执行"
   },
   {
     "id": "CASE-0046",
