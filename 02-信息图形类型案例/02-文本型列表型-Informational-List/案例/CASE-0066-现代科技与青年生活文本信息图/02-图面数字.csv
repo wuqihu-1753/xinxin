@@ -1,0 +1,4 @@
+record_id,module_id,visible_value,unit,display_context,denominator_status,evidence_status,source_reference
+N01,upper_pie,73.9,%,Filipinos use the internet for social media,not_verified,E1_label_only,The-Impact-of-Modern-Technology.jpg
+N02,upper_pie,26.1,%,unlabelled_complement_on_pie,not_verified,E1_label_only,The-Impact-of-Modern-Technology.jpg
+N03,upper_callout,20,%,Filipino children experienced online sexual abuse and exploitation,not_verified,E1_label_only,The-Impact-of-Modern-Technology.jpg

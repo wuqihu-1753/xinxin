@@ -126,6 +126,20 @@
     "legacy_files_removed": true
   },
   {
+    "id": "CASE-0066",
+    "name": "CASE-0066-现代科技与青年生活文本信息图",
+    "path": "02-信息图形类型案例/02-文本型列表型-Informational-List/案例/CASE-0066-现代科技与青年生活文本信息图",
+    "tag": "02-文本型列表型-Informational-List",
+    "images": 1,
+    "csv_rows": 12,
+    "csv_error": null,
+    "analysis": true,
+    "source": true,
+    "dictionary": true,
+    "v4_review": "原图与栏目/数字L1已归档；作者授权、L0、分母和人工终评待核；图像底部截断",
+    "legacy_files_removed": true
+  },
+  {
     "id": "CASE-0001",
     "name": "CASE-0001-编年回环时间轴",
     "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/CASE-0001-编年回环时间轴",

@@ -1,0 +1,13 @@
+record_id,group_id,display_order,visible_heading,position,role,evidence_status,source_reference
+T01,problem,1,Why it is Urgent,upper_left,group_heading,E1,The-Impact-of-Modern-Technology.jpg
+T02,problem,2,Unsupervised Exposure to the Internet and Media,upper_left,parallel_item_A,E1,The-Impact-of-Modern-Technology.jpg
+T03,problem,3,Problematic Social Media Use being linked to poor mental health,middle_left,parallel_item_B,E1,The-Impact-of-Modern-Technology.jpg
+T04,problem,4,Online Bullying and Appearance Pressure Affect Students' Self-Concept,middle_right,parallel_item_C,E1,The-Impact-of-Modern-Technology.jpg
+T05,explanation,5,How science/technology contributed to this problem,left_middle,explanatory_section,E1,The-Impact-of-Modern-Technology.jpg
+T06,explanation,6,How science/technology is essential to the solution,left_lower,explanatory_section,E1,The-Impact-of-Modern-Technology.jpg
+T07,solution,7,Building or Using Background Health Tracking Technology,right_middle,proposal_heading,E1,The-Impact-of-Modern-Technology.jpg
+T08,solution,8,Phase 1 - Gather information and user statistics,right_lower,local_phase_1,E1,The-Impact-of-Modern-Technology.jpg
+T09,solution,9,Phase 2 - Protect (Privacy lockdown),right_lower,local_phase_2,E1,The-Impact-of-Modern-Technology.jpg
+T10,solution,10,Phase 3 - Learn (Understanding your Norm),right_lower,local_phase_3,E1,The-Impact-of-Modern-Technology.jpg
+T11,solution,11,Phase 4 - Act (Gentle nudges to remind you),right_bottom,local_phase_4,E1_partial,The-Impact-of-Modern-Technology.jpg
+T12,outcome,12,What will change if the solution is implemented,left_bottom,outcome_heading,E1_partial,The-Impact-of-Modern-Technology.jpg
