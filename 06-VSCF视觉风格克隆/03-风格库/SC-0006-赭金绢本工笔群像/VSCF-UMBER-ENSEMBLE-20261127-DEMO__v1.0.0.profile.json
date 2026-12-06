@@ -1,0 +1,417 @@
+{
+  "style_id": "VSCF-UMBER-ENSEMBLE-20261127-DEMO",
+  "style_version": "1.0.0",
+  "style_name": "暖赭古绢层叠群像",
+  "identity_statement": "暖赭金旧绢外观上，以深褐细线和低饱和设色描绘满幅分层小群像，曲折路径、树石台地与侧向水流组织空间，离散朱红串联视线。",
+  "lineage": {
+    "parent": null,
+    "derived_from": null,
+    "change_type": "initial",
+    "changes": []
+  },
+  "sources": [
+    {
+      "reference_id": "ref-1",
+      "role": "style_and_composition",
+      "locator": "libfile_fb01a270ee548191b723604a5c3c9168",
+      "description": "实际查看《山海群仙赴瑶池.png》完整图像；仅将可见图像作为参考，不从名称推断作者年代，也不继承未读取的旧风格档案。",
+      "availability": "materialized_and_viewed"
+    }
+  ],
+  "systems": {
+    "style_identity": {
+      "observations": [
+        {
+          "description": "满幅群像以细密勾线和低饱和设色呈现，表面有古旧绢画般纹理。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "style_identity-01",
+          "constraint": "保持古旧绢本工笔重彩外观与多群组叙事，所有对象使用同一线描设色语法。",
+          "reason": "媒介外观与组织方式共同识别风格。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "题材",
+          "allowed": "可转为现实生活、人物、器物或环境群像",
+          "boundary": "不得混入异质照片或现代卡通贴图"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "无法由屏幕图确定作者、年代及真实载体。"
+      ]
+    },
+    "color": {
+      "observations": [
+        {
+          "description": "目测暖赭金面积最大，炭褐建立暗部，米白、灰蓝绿和朱红分散在人物与器物中；非取样测量。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "color-01",
+          "constraint": "暖赭金与褐黑统领全幅，低饱和青绿蓝白作辅色，小面积朱红跨群组分散。",
+          "reason": "色彩角色及面积关系比具体道具颜色更稳定。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "载色对象",
+          "allowed": "红色可由布衣、布条等承载；冷色可在植物、衣服和棚布间转移",
+          "boundary": "不得把点状红色汇成巨大主色块，不用荧光高饱和"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "无精确色值、面积比例、ICC或专色号。"
+      ]
+    },
+    "lighting": {
+      "observations": [
+        {
+          "description": "人物与云山无明显一致投影；体积主要靠线条与色层，暗部平稳。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "lighting-01",
+          "constraint": "保持平漫照明，以线描与浅层色阶塑形，不加入强投影或逆光光晕。",
+          "reason": "强摄影灯光会破坏画面平面装饰性。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "局部明暗",
+          "allowed": "按人物遮挡和山石层次微调",
+          "boundary": "不得制造单一戏剧聚光中心"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": [
+        "真实光源方向不明，平漫照明为外观归纳。"
+      ]
+    },
+    "composition": {
+      "observations": [
+        {
+          "description": "竖幅约1:2；上部云中群组，中左古树，中部台地，下左路径、右下水纹，形成多层交错。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "composition-01",
+          "constraint": "维持纵向分层、多中心小群组、曲折路径与侧向水流相互接力，中左树木和中部台地构成主骨架。",
+          "reason": "这是原图整体观看节奏，不等同于每个道具坐标。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "空间语义",
+          "allowed": "云带可改山径坡岸；台地可改集市；具体分组位置可微调",
+          "boundary": "不改为单主角、横向单排或大面积空背景"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "分区比例为目测近似，未做像素测量。"
+      ]
+    },
+    "scale": {
+      "observations": [
+        {
+          "description": "人相对环境很小；近处较大、远处较小，无占满画面的单个面孔。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "scale-01",
+          "constraint": "环境包容小人物群组，以有限大小递减表达纵深，重要人物也不变为巨型主角。",
+          "reason": "大小关系维持远观群像的观看尺度。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "人数与景别",
+          "allowed": "可按主题调整人数和组间距离",
+          "boundary": "重要器物仍须与人物尺度相容"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "未逐一计数人物或测量身高比例。"
+      ]
+    },
+    "painting_language": {
+      "observations": [
+        {
+          "description": "细深褐轮廓勾出衣褶、云纹、水纹，树石有细碎皴纹；色层薄而有底色。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "painting_language-01",
+          "constraint": "以温润深褐细线勾形，连续衣褶与密集纹样结合薄层设色和皴染。",
+          "reason": "线与色层的组织方式直接决定绘画语法。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "纹样内容",
+          "allowed": "云纹可改水纹、菌褶、竹编、岩纹",
+          "boundary": "不改粗黑描边、矢量平涂、厚重油画刀痕"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "原始笔刷与颜料类型不可确认。"
+      ]
+    },
+    "edges": {
+      "observations": [
+        {
+          "description": "人物衣缘较清晰，树叶暗块及山石与底色有局部融合，表面磨损截断少量线条。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "edges-01",
+          "constraint": "细清轮廓与局部暗色融边并存，磨损轻度打断表层但不吞没形体。",
+          "reason": "边缘层级同时保持可读性和旧画整体感。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "虚实位置",
+          "allowed": "可随新遮挡关系安排软硬边",
+          "boundary": "不全幅同锐利，也不整体模糊"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "finish": {
+      "observations": [
+        {
+          "description": "画面上中下皆有密集细节；远处人物仍有衣纹和器物，局部旧损并非粗略未完成。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "finish-01",
+          "constraint": "远中近各层保持细致可读，按观看尺度简化而不大面积省略远景。",
+          "reason": "均衡细致是原图特征，不能套用远景低完成度。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "细节重点",
+          "allowed": "新主题的手部动作和主要器物可加强",
+          "boundary": "不把一个区域做成照片级特写，另一区域只涂色"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "缩略查看可能隐藏更微小痕迹。"
+      ]
+    },
+    "information_density": {
+      "observations": [
+        {
+          "description": "多组人物、骑兽、树石和纹样铺满画幅，各组由云带、暗部或台地分隔。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "information_density-01",
+          "constraint": "保持高信息密度，群组内部密、过渡带相对疏，重复中有姿态和方向变化。",
+          "reason": "保留繁而有序的密度节奏。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "对象数量",
+          "allowed": "可删除旧题材并增补新主题功能群组",
+          "boundary": "不复制相同人脸姿势，不以无意义饰物填满间隙"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "群组数量未精确计数。"
+      ]
+    },
+    "material_texture": {
+      "observations": [
+        {
+          "description": "暖底具有细小纵横纹、斑驳暗点、局部擦损和低光泽，物体本身另有树皮、水纹等纹理。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "material_texture-01",
+          "constraint": "维持细密织物般底纹、低光泽薄色层及自然局部磨损，同时独立描画各物体材质。",
+          "reason": "材质层分离避免把统一噪点误当成风格。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "物体材质",
+          "allowed": "可引入竹编、粗布、菌褶等新材质",
+          "boundary": "不能加入塑料高光、统一噪点覆盖或吞没细节的大裂纹"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": [
+        "绢本是外观判断，真实纤维、克重和制作工艺未知。"
+      ]
+    },
+    "subject_design": {
+      "observations": [
+        {
+          "description": "人物小而修长、服饰层叠、五官简约，多侧身或三分之二侧身，姿势有方向变化。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "subject_design-01",
+          "constraint": "人物保持小尺度修长轮廓、概括五官、流畅衣褶和多向姿态。",
+          "reason": "造型语法可迁移，神仙身份不应锁定。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "身份服饰动作",
+          "allowed": "可改村民、船夫、摊主与劳动动作",
+          "boundary": "服饰按题材朴素化，避免Q版大头和现代塑胶IP"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "不推断人物具体历史身份。"
+      ]
+    },
+    "visual_anchors": {
+      "observations": [
+        {
+          "description": "中左古树、中央台地、右侧水流为大结构；红衣群组与浅色面孔逐级引导视线。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "visual_anchors-01",
+          "constraint": "以中左树冠和中部活动台地作空间锚点，以分散红色人物和浅色器物串联上下群组。",
+          "reason": "结构与颜色共同引导阅读，不依赖标题。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "焦点内容",
+          "allowed": "台地活动可改劳动、交易或聚会",
+          "boundary": "不能新增占全画幅的标题或孤立大头肖像"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "tension": {
+      "observations": [
+        {
+          "description": "上方浮动云群与下方沉厚岩石对照；人群动态与大树静势并存，暖底和灰绿形成含蓄冷暖差。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "tension-01",
+          "constraint": "保留流动小群组与沉稳树石、细线纹样与大暗块、暖底与少量冷色的对照。",
+          "reason": "含蓄动静及疏密关系提供张力，不能只靠强灯光。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "流动媒介",
+          "allowed": "云上行进可转成地面人流与水上运输",
+          "boundary": "动作可生动但不变战斗爆炸场景"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "print_characteristics": {
+      "observations": [
+        {
+          "description": "当前可见的是织物般纹理和磨损，未辨认到规则印刷网点、套印彩边或排版文字。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "print_characteristics-01",
+          "constraint": "不额外添加可见网点、错版彩边、现代印刷边框、题字和印章；保留既有旧画表面外观。",
+          "reason": "印刷效果不能凭复古印象捏造。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "文字与版式",
+          "allowed": "本次无文字；未来文字需求须单独记录并评估是否产生风格变体",
+          "boundary": "不得把磨损断言为某种已验证印刷工艺"
+        }
+      ],
+      "confidence": "medium",
+      "unknowns": [
+        "真实印刷工艺、CMYK、纸张、压痕均未知；当前观察尺度不能排除微细网点。"
+      ]
+    }
+  },
+  "source_elements": [
+    {
+      "element": "云上仙班与龙凤骑兽",
+      "visual_role": "分层小群组及流动方向",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "中左古树与中央聚会台地",
+      "visual_role": "大暗块和叙事焦点",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "仙桃供盘、仙鹤与仪仗",
+      "visual_role": "浅色细节点与主题识别",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "曲折队列与右下水族",
+      "visual_role": "上下空间联系和边缘流动",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+{
+  "schema_version": "1.0.0",
+  "task_type": "style_profile",
+  "style_profile": {
+    "style_id": "VSCF-GEOMETRIC-SANDGRAIN-20261129",
+    "style_version": "1.0.0",
+    "style_name": "砂粒印刷几何肖像",
+    "identity_statement": "以米白纸底承托大幅裁切的单人几何肖像，暖赭金与深褐色版叠出下沉重心，少量高对比五官与全幅细砂纸纹共同形成平面印刷外观。",
+    "lineage": {
+      "parent": null,
+      "derived_from": null,
+      "change_type": "initial",
+      "changes": []
+    },
+    "sources": [
+      {
+        "reference_id": "ref-poster",
+        "role": "style_and_composition",
+        "locator": "44838fb56daeba9c805a4a4701be26a.jpg",
+        "description": "竖版暖棕几何人物肖像，纸面与色版有高密度细粒纹理。",
+        "availability": "current_turn"
+      }
+    ],
+    "systems": {
+      "style_identity": {
+        "observations": [
+          {
+            "description": "可见的是平面几何肖像与密布细颗粒的复古印刷外观。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "style-identity-01",
+            "constraint": "以少量扁平几何色块和全幅细粒纸感建立肖像。",
+            "reason": "大形的形式语言与微纹理共同定义画面。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "主体身份",
+            "allowed": "人物或角色可替换。",
+            "boundary": "仍须用同一套平面几何语言重绘。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "color": {
+        "observations": [
+          {
+            "description": "暖米白底，赭金肤色，深褐色大暗块，眼白和暗瞳形成局部高对比。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "color-01",
+            "constraint": "暖中性色底配暖黄褐主块，深色压住角部及下部，少量对比色聚于识别焦点。",
+            "reason": "大面积暖调与眼部明暗反差同时维持印刷海报的层次。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "角色固有色",
+            "allowed": "保留识别所需的局部固有色，例如眼睛的绿。",
+            "boundary": "强调色控制在焦点，主色仍采用赭金和蜜黄。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "lighting": {
+        "observations": [
+          {
+            "description": "脸侧和下部有局部深色过渡，大形主体整体保持平涂感。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "lighting-01",
+            "constraint": "明暗来自少量色版叠压与局部粒化过渡。",
+            "reason": "保持平面性并容纳原参考的深浅层次。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "暗部位置",
+            "allowed": "可随角色外轮廓调整叠色位置。",
+            "boundary": "保留偏侧的深色层与平面色块基调。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "composition": {
+        "observations": [
+          {
+            "description": "竖版单人近景，头部上方有空白，画面下方由延伸出画的宽肩和深色衣着承重。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "composition-01",
+            "constraint": "单个主体使用竖版近幅裁切，上部留纸白、下部主体铺满，保持略微不对称。",
+            "reason": "上轻下重与近距离肖像裁切决定原参考的版式。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "裁切与微版式",
+            "allowed": "可随头身轮廓调整裁肩位置、角落文字及留白。",
+            "boundary": "主角保持唯一焦点。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "scale": {
+        "observations": [
+          {
+            "description": "可见头部和肩胸占据画幅主体，无环境场景。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "scale-01",
+            "constraint": "主体放大并裁切至胸腹近景，眼部位于上半部。",
+            "reason": "近景尺度让大形与小五官形成明显比例反差。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "裁切高度",
+            "allowed": "可露出少量手臂或腹部。",
+            "boundary": "镜头保持近景和下缘出血感。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "painting_language": {
+        "observations": [
+          {
+            "description": "脸、肩由矩形、弧形、椭圆等色块组成，表情只用少量图形。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "painting-language-01",
+            "constraint": "用少量无描边的正负形、圆弧和整块色面搭建人物。",
+            "reason": "最少的形状足以重建平面几何肖像。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "造型基元",
+            "allowed": "面部轮廓可用圆顶和连贯曲线替换原参考的矩形。",
+            "boundary": "保持大块几何归纳和简化表情。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "edges": {
+        "observations": [
+          {
+            "description": "主体外边界清晰，内侧局部褐色叠层和颗粒带略软。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "edges-01",
+            "constraint": "主轮廓和识别形状用硬边，局部叠色可在块内颗粒化渐散。",
+            "reason": "硬外边与软墨纹同时保留图形可读性和质地。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "内边软化范围",
+            "allowed": "按角色形体选择一两处色块边缘做颗粒过渡。",
+            "boundary": "眼口及大轮廓保持清晰。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "finish": {
+        "observations": [
+          {
+            "description": "所有大色块充分完成，眼、眉和衣着结构都高度简化。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "finish-01",
+            "constraint": "以统一哑光印刷完成度覆盖全画，小五官清楚，面部细节克制。",
+            "reason": "让大形和印刷纹理主导视觉。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "五官细节",
+            "allowed": "允许使用角色固有的瞳孔和微笑。",
+            "boundary": "避免高光和额外饰物扰乱平面肖像。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "information_density": {
+        "observations": [
+          {
+            "description": "宏观上图形极少，微观上全幅点状颗粒密集，角落文字远小于肖像。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "information-density-01",
+            "constraint": "宏观稀疏，微观颗粒密集，主题集中在一个脸部与一个身体大形。",
+            "reason": "这是参考图远看简洁、近看有肌理的条件。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "小字",
+            "allowed": "未指定文字时可去掉；有主题文案时可少量置于周边。",
+            "boundary": "上部维持纸白留空。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "material_texture": {
+        "observations": [
+          {
+            "description": "纸白、暖金和深褐区域均可见密布的细砂状颗粒，深色区墨感较重。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "material-texture-01",
+            "constraint": "全幅保留细小斑点、暖纸本底、不同色块的墨量变化和局部洇散。",
+            "reason": "颗粒同时作用于纸和墨，形成哑光印刷表面。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "粒度和墨量",
+            "allowed": "根据输出像素尺寸调整颗粒大小和深浅。",
+            "boundary": "维持细密而不遮蔽五官。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": [
+          "纸张克重、真实油墨和实物触感未知。"
+        ]
+      },
+      "subject_design": {
+        "observations": [
+          {
+            "description": "参考海报的表情依赖少量几何五官，轮廓有清楚的大小形对照。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "subject-design-01",
+            "constraint": "角色先由外轮廓辨识，再由两眼与口等少数形状确认。",
+            "reason": "肖像识别来自几何轮廓和五官关系。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "人物身份与姿态",
+            "allowed": "允许替换人物和改变为轻微三分之二侧转或近正面。",
+            "boundary": "保留新角色轮廓、表情与固有识别细节。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "visual_anchors": {
+        "observations": [
+          {
+            "description": "首先看见两眼，随后沿暖脸与侧边深色块移动到胸肩大块。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "visual-anchors-01",
+            "constraint": "把最明确的小尺度色彩与明暗反差集中于双眼，下方大形稳定画面。",
+            "reason": "小焦点与大底形的顺序维持画面层级。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "下方视觉锚点",
+            "allowed": "可由服装大块迁移到腹部色块。",
+            "boundary": "眼睛仍是第一焦点。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "tension": {
+        "observations": [
+          {
+            "description": "参考图靠清浅纸白与厚重下部、尖锐小形与宽大弧形产生张力。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "tension-01",
+            "constraint": "保留上轻下重、开阔纸白与大形出血、少量小形对大面的关系。",
+            "reason": "依靠尺度、疏密和明暗建立张力。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "人物情绪",
+            "allowed": "允许从警觉表情转为轻微微笑。",
+            "boundary": "版式的明暗和尺度反差仍可读。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "print_characteristics": {
+        "observations": [
+          {
+            "description": "全幅可见非规则细颗粒和局部重墨叠色色带，边角字很小；无明确可辨的套色位移。",
+            "basis": "observed",
+            "reference_id": "ref-poster"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "print-characteristics-01",
+            "constraint": "使用细密随机点状墨纹和局部叠色色带，纸白留纹理。",
+            "reason": "印刷感来自颗粒和叠色，与模拟旧纸破损无关。"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "叠色和边角符号",
+            "allowed": "叠色落点随主体调整，边角文案按主题适配。",
+            "boundary": "保持轮廓，避免强制添加错版、破损与不相关标记。"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": [
+          "无法由屏幕图确认印刷工艺、网目数、墨种、色彩配置或套印数值。"
+        ]
+      }
+    },
+    "source_elements": [
+      {
+        "element": "方脸、发髻、发辫、胡须",
+        "visual_role": "形成头部轮廓差与暗色斜向节奏",
+        "carry_over": "only_if_theme_relevant_or_user_required"
+      },
+      {
+        "element": "圆眼与暗色瞳孔",
+        "visual_role": "面部聚焦",
+        "carry_over": "only_if_theme_relevant_or_user_required"
+      },
+      {
+        "element": "深色肩胸",
+        "visual_role": "压住画幅下部并出血",
+        "carry_over": "only_if_theme_relevant_or_user_required"
+      },
+      {
+        "element": "角落署名、日期和标识",
+        "visual_role": "边缘的次级排版信息",
+        "carry_over": "only_if_theme_relevant_or_user_required"
+      }
+    ]
+  },
+  "migration": null,
+  "compiled_prompt": {
+    "zh": "用暖米白细砂纸底和少量赭金、蜜黄与深褐色块绘制竖版单主体几何肖像。主体靠下铺满并穿出底边，上部留白，头胸近裁。用圆弧、椭圆和局部硬切面塑造轮廓，五官高度简化，最明确的局部对比集中于眼部。全幅保留微细、不规则的点状纸粒和哑光油墨视觉效果，块内少量暖棕颗粒叠色向侧面和底部压暗。",
+    "negative": [
+      "光滑三维塑料高光",
+      "粗厚描边",
+      "大范围道具或场景",
+      "仿造参考中的署名与标识"
+    ]
+  },
+  "validation": {
+    "structure": "checked",
+    "inheritance": "not_applicable",
+    "prompt_consistency": "checked",
+    "visual_review": "not_generated",
+    "notes": [
+      "独立风格档案，基于本次实际查看的海报参考建立。"
+    ]
+  }
+}
