@@ -1,0 +1,12 @@
+record_id,category_on_image,biomass,unit
+01,Arthropods Marine,1.0,Gt C
+02,Fish,0.7,Gt C
+03,Annelids,0.2,Gt C
+04,Arthropods Terrestrial,0.2,Gt C
+05,Mollusks,0.2,Gt C
+06,Cnidarians,0.1,Gt C
+07,Livestock,0.1,Gt C
+08,Humans,0.06,Gt C
+09,Nematodes,0.02,Gt C
+10,Wild Mammals,0.007,Gt C
+11,Wild Birds,0.002,Gt C

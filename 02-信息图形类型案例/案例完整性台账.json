@@ -856,6 +856,20 @@
     "legacy_files_removed": true
   },
   {
+    "id": "CASE-0071",
+    "name": "CASE-0071-动物生物量立方块比较",
+    "path": "02-信息图形类型案例/16-三维型-3D/案例/CASE-0071-动物生物量立方块比较",
+    "tag": "16-三维型-3D",
+    "images": 1,
+    "csv_rows": 11,
+    "csv_error": null,
+    "analysis": true,
+    "source": true,
+    "dictionary": true,
+    "v4_review": "已核图面转录；原刊、L0 和人工终评待核",
+    "legacy_files_removed": false
+  },
+  {
     "id": "CASE-0060",
     "name": "CASE-0060-建筑设计关键词云",
     "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/CASE-0060-建筑设计关键词云",
