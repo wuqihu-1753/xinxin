@@ -1,0 +1,411 @@
+{
+  "style_id": "VSCF-OCULAR-COLLAGE-001",
+  "style_version": "1.0.0",
+  "style_name": "黑底高彩·眼球几何拼贴海报",
+  "identity_statement": "纯黑底上以不透明的高彩几何色块、橙白黑眼球符号、细线轨道和裁切双语大字，形成不对称的艺术展视觉。",
+  "lineage": {
+    "parent": null,
+    "derived_from": null,
+    "change_type": "initial",
+    "changes": []
+  },
+  "sources": [
+    {
+      "reference_id": "ref-1",
+      "role": "style",
+      "locator": "image(20261206-162954).png",
+      "description": "用户上传的艺术展竖版海报",
+      "availability": "current_turn"
+    }
+  ],
+  "systems": {
+    "style_identity": {
+      "observations": [
+        {
+          "description": "黑底上的扁平几何展览海报，眼球与排字共同构图",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "style_identity-01",
+          "constraint": "采用硬边几何拼贴与中英双语编辑式排版",
+          "reason": "黑底上的扁平几何展览海报，眼球与排字共同构图"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "展览主题",
+          "allowed": "展名和活动性质可变，保留图文混排",
+          "boundary": "采用硬边几何拼贴与中英双语编辑式排版"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "color": {
+      "observations": [
+        {
+          "description": "纯黑与白为骨架，蓝绿红多边形围绕杏桃大圆，橙黄玫红翠绿聚于底部",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "color-01",
+          "constraint": "大面积杏桃缓冲高饱和色块，橙眼白底实黑瞳",
+          "reason": "纯黑与白为骨架，蓝绿红多边形围绕杏桃大圆，橙黄玫红翠绿聚于底部"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "色块形状",
+          "allowed": "色块互换位置需保留冷暖与面积对比",
+          "boundary": "大面积杏桃缓冲高饱和色块，橙眼白底实黑瞳"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "色值为屏幕外观近似值"
+      ]
+    },
+    "lighting": {
+      "observations": [
+        {
+          "description": "色块明暗服务配色分区",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "lighting-01",
+          "constraint": "全幅平涂，无投影和体积光",
+          "reason": "色块明暗服务配色分区"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "色彩明度",
+          "allowed": "明度变化由独立色块承担",
+          "boundary": "全幅平涂，无投影和体积光"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "composition": {
+      "observations": [
+        {
+          "description": "左竖条、右中巨圆、底部拼贴、右上黑区",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "composition-01",
+          "constraint": "维持不对称重心与左竖右圆的骨架",
+          "reason": "左竖条、右中巨圆、底部拼贴、右上黑区"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "局部坐标",
+          "allowed": "眼球和色块可微调，信息区不得被遮挡",
+          "boundary": "维持不对称重心与左竖右圆的骨架"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "scale": {
+      "observations": [
+        {
+          "description": "巨圆、大字、中型眼球、细线和点之间尺度跳跃",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "scale-01",
+          "constraint": "巨圆约七成版宽，重复眼球至少有三档视觉尺度",
+          "reason": "巨圆、大字、中型眼球、细线和点之间尺度跳跃"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "眼球大小",
+          "allowed": "可调各组比例，保持明显大小差",
+          "boundary": "巨圆约七成版宽，重复眼球至少有三档视觉尺度"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "painting_language": {
+      "observations": [
+        {
+          "description": "细黑单线、黑色粗字、不透明平涂",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "painting_language-01",
+          "constraint": "用清晰线条和封闭几何色面组织形体",
+          "reason": "细黑单线、黑色粗字、不透明平涂"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "线条方向",
+          "allowed": "保留粗字与细线两级对照",
+          "boundary": "用清晰线条和封闭几何色面组织形体"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "edges": {
+      "observations": [
+        {
+          "description": "几何硬边、字形裁切与轮廓遮挡",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "edges-01",
+          "constraint": "色块边界清楚，裁切限于装饰性大字",
+          "reason": "几何硬边、字形裁切与轮廓遮挡"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "裁切与叠压",
+          "allowed": "文字信息保持完整",
+          "boundary": "色块边界清楚，裁切限于装饰性大字"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "finish": {
+      "observations": [
+        {
+          "description": "大面干净，细节集中在眼部、轨道和信息区",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "finish-01",
+          "constraint": "大色面保持简洁，细线局部加密",
+          "reason": "大面干净，细节集中在眼部、轨道和信息区"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "细节强度",
+          "allowed": "细节避免均匀铺满",
+          "boundary": "大色面保持简洁，细线局部加密"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "information_density": {
+      "observations": [
+        {
+          "description": "中下密集，上右和左下边缘留黑作为文字区",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "information_density-01",
+          "constraint": "密集拼贴与清爽信息分区并存",
+          "reason": "中下密集，上右和左下边缘留黑作为文字区"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "文案长度",
+          "allowed": "保持双语可辨与信息层级",
+          "boundary": "密集拼贴与清爽信息分区并存"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "material_texture": {
+      "observations": [
+        {
+          "description": "屏幕图呈现平滑、不透明的均匀色面",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "material_texture-01",
+          "constraint": "无模拟旧纸、颗粒与立体材质",
+          "reason": "屏幕图呈现平滑、不透明的均匀色面"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "表面细节",
+          "allowed": "以实线排线代替颗粒",
+          "boundary": "无模拟旧纸、颗粒与立体材质"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "subject_design": {
+      "observations": [
+        {
+          "description": "白圆、连体双圆、橙色杏仁眼裂、黑瞳互相组合",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "subject_design-01",
+          "constraint": "眼球作为图形母题，视线和轮廓可变化",
+          "reason": "白圆、连体双圆、橙色杏仁眼裂、黑瞳互相组合"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "眼球方向与组合",
+          "allowed": "眼裂和瞳孔保有明确形状和色彩反差",
+          "boundary": "眼球作为图形母题，视线和轮廓可变化"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "visual_anchors": {
+      "observations": [
+        {
+          "description": "杏桃圆与白眼为主焦点，蓝竖条和底部裁字为次焦点",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "visual_anchors-01",
+          "constraint": "文字可读性依托杏桃底和黑色留白，保留双色高反差",
+          "reason": "杏桃圆与白眼为主焦点，蓝竖条和底部裁字为次焦点"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "信息字段",
+          "allowed": "日期与地点可替换，保留可读分区",
+          "boundary": "文字可读性依托杏桃底和黑色留白，保留双色高反差"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "tension": {
+      "observations": [
+        {
+          "description": "粗细、冷暖、圆弧直线、完整与裁切形成对比",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "tension-01",
+          "constraint": "通过尺度跳跃与交叠制造动势",
+          "reason": "粗细、冷暖、圆弧直线、完整与裁切形成对比"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "裁字和放射线",
+          "allowed": "维持多方向节奏",
+          "boundary": "通过尺度跳跃与交叠制造动势"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "print_characteristics": {
+      "observations": [
+        {
+          "description": "平滑实色硬边，斜排线局部出现，观察不到清晰网点",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "print_characteristics-01",
+          "constraint": "保持实色色面、清晰字边与独立图形排线",
+          "reason": "平滑实色硬边，斜排线局部出现，观察不到清晰网点"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "输出媒介",
+          "allowed": "印刷配置另行确定",
+          "boundary": "保持实色色面、清晰字边与独立图形排线"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "纸张、印刷工艺、专色和ICC配置未知"
+      ]
+    }
+  },
+  "source_elements": [
+    {
+      "element": "白色单眼与连体双眼",
+      "visual_role": "引导视线并连接色块",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "杏桃巨圆",
+      "visual_role": "承托展期地点双语信息",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "蓝竖条及裁切大字",
+      "visual_role": "构建左侧纵向骨架",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "原艺术周标识和机构脚注",
+      "visual_role": "原活动身份识别",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    }
+  ],
+  "palette_approx": {
+    "black": "#050505",
+    "white": "#FBFBFB",
+    "apricot": "#FFC386",
+    "blue": "#0887DE",
+    "lime": "#55E44B",
+    "red": "#FF303D",
+    "orange": "#FF8400",
+    "yellow": "#FFE800",
+    "magenta": "#F900ED",
+    "emerald": "#0BCC7E"
+  }
+}
