@@ -1,0 +1,403 @@
+{
+  "style_id": "VSCF-VERMILION-TRACE-001",
+  "style_version": "1.0.0",
+  "style_name": "朱红墨迹点阵·半透明叠层",
+  "identity_statement": "冷白档案式留边内，朱红竖向点列在浅粉半透明阶梯条带间向下晕染，以少量柠檬黄圆点标记边界。",
+  "lineage": {
+    "parent": null,
+    "derived_from": null,
+    "change_type": "initial",
+    "changes": []
+  },
+  "sources": [
+    {
+      "reference_id": "ref-1",
+      "role": "style",
+      "locator": "image(20261206-133451).png",
+      "description": "白底、红点和黄色圆边标组成的抽象参考",
+      "availability": "current_turn"
+    }
+  ],
+  "systems": {
+    "style_identity": {
+      "observations": [
+        {
+          "description": "冷白留边包围一块矩形红点印迹试片。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "style_identity-01",
+          "constraint": "保持档案式试片外观和单一主矩形。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "抽象主题",
+          "allowed": "可替换记录对象",
+          "boundary": "通过印迹组织表达"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "color": {
+      "observations": [
+        {
+          "description": "背景灰白，铺色浅粉，点迹由朱红至暗绯红，边缘有亮柠檬黄。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "color-01",
+          "constraint": "冷白与浅粉占大面，朱红点列为主体，柠檬黄只用作少量边缘锚点。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "红色深浅",
+          "allowed": "可小幅变化",
+          "boundary": "维持红黄面积与职能区别"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "lighting": {
+      "observations": [
+        {
+          "description": "明度均匀，未见明显投影。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "lighting-01",
+          "constraint": "采用近似正射扫描的均匀漫射光。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "亮度",
+          "allowed": "可微调",
+          "boundary": "保持无明显方向阴影"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "实际采集设备与照明布置未知"
+      ]
+    },
+    "composition": {
+      "observations": [
+        {
+          "description": "矩形近居中，约占画幅宽81%、高83%，外侧保留白边。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "composition-01",
+          "constraint": "竖画幅单矩形，左疏右密，角落保留微型标尺。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "局部坐标",
+          "allowed": "可重排",
+          "boundary": "维持边界、密度方向和标尺低层级"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "scale": {
+      "observations": [
+        {
+          "description": "黄圆比单枚红点明显大，矩形压倒性地大于角落标尺。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "scale-01",
+          "constraint": "红点为微观单元，黄色圆标为中尺度定位，矩形为宏观主体。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "点径",
+          "allowed": "可随图幅调整",
+          "boundary": "保持尺度层级"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "painting_language": {
+      "observations": [
+        {
+          "description": "红点沿窄列堆叠，形成阶梯和间断的水平细线。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "painting_language-01",
+          "constraint": "用离散墨点、竖列堆叠和阶梯式透明剪切构形。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "列高",
+          "allowed": "可重编",
+          "boundary": "保持可辨离散点和垂直方向"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "edges": {
+      "observations": [
+        {
+          "description": "条带裁切清晰，点迹边缘和向下拖尾柔化。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "edges-01",
+          "constraint": "保留硬裁切与柔渗墨并置。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "拖尾长度",
+          "allowed": "可按聚散调整",
+          "boundary": "拖尾沿竖向衰减"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "finish": {
+      "observations": [
+        {
+          "description": "标记轮廓利落，粉底和墨迹存在细微不均。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "finish-01",
+          "constraint": "整体干净，表面瑕疵集中在印迹区域。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "颗粒量",
+          "allowed": "可小幅变化",
+          "boundary": "保留外白边清洁"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "information_density": {
+      "observations": [
+        {
+          "description": "左侧多断空，右侧点串较长而密，横带划分节奏。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "information_density-01",
+          "constraint": "保持从疏到密的横向密度差和间断横向分段。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "局部聚团",
+          "allowed": "可改变",
+          "boundary": "保留大片空缺及高密区"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "material_texture": {
+      "observations": [
+        {
+          "description": "粉色叠层半透明，底面有细弱竖纹与墨渍。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "material_texture-01",
+          "constraint": "使用薄片般透叠质感与轻微竖纹。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "纹理强度",
+          "allowed": "可微调",
+          "boundary": "维持哑光与半透明观感"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "实际基材与纸张规格未知"
+      ]
+    },
+    "subject_design": {
+      "observations": [
+        {
+          "description": "主体由点串、竖条、水平断点构成。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "subject_design-01",
+          "constraint": "以可重复的点串与条带组织主体。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "点阵序列",
+          "allowed": "可替换为主题序列",
+          "boundary": "保持单元几何语法"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "原作数据含义未知"
+      ]
+    },
+    "visual_anchors": {
+      "observations": [
+        {
+          "description": "约七枚黄圆跨边或被边缘遮挡，左下是小型黑白标尺。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "visual_anchors-01",
+          "constraint": "黄色锚点贴矩形边缘并有遮挡变化，标尺留在边框外。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "黄圆数量",
+          "allowed": "可小幅调整",
+          "boundary": "锚点仍只出现在周边"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "tension": {
+      "observations": [
+        {
+          "description": "规则外框与内部参差点列形成对照，红色密区和浅色空区共存。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "tension-01",
+          "constraint": "用规整外框约束不均匀内纹，维持强弱节奏。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "密区位置",
+          "allowed": "可在相邻区域调整",
+          "boundary": "保留左疏右密"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "print_characteristics": {
+      "observations": [
+        {
+          "description": "红点局部重叠、墨晕向下，透明色块可见叠色。",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "print_characteristics-01",
+          "constraint": "呈现局部叠色和方向性墨晕。",
+          "reason": "保留参考图的可辨视觉关系。"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "墨色偏差",
+          "allowed": "可随点串微变",
+          "boundary": "效果集中于红色印迹"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "实际印刷工艺、墨种与专色未知"
+      ]
+    }
+  },
+  "source_elements": [
+    {
+      "element": "红色短点串",
+      "visual_role": "构成从左疏到右密的主节奏",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "半透明竖向条带",
+      "visual_role": "组成立于墨点下方的叠层与拖尾",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "黄色圆标",
+      "visual_role": "定位矩形边缘",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "黑白比例尺形细条",
+      "visual_role": "建立档案式采集语境",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    }
+  ]
+}
