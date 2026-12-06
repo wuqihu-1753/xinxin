@@ -1,0 +1,406 @@
+{
+  "style_id": "VSCF-FAUNA-LANDSCAPE-001",
+  "style_version": "1.0.0",
+  "style_name": "黑白细刻·动物地景融合",
+  "identity_statement": "动物剪影与微缩山林、崖壁、水体共享黑白线刻，依靠生理特征和地貌线索并行读图。",
+  "lineage": {
+    "parent": null,
+    "derived_from": null,
+    "change_type": "initial",
+    "changes": []
+  },
+  "sources": [
+    {
+      "reference_id": "ref-1",
+      "role": "style",
+      "locator": "image(20261206-135327).png",
+      "description": "熊猫、猕猴、长喙鸟、有角牛形动物的黑白地景融合四联画",
+      "availability": "current_turn"
+    }
+  ],
+  "systems": {
+    "style_identity": {
+      "observations": [
+        {
+          "description": "动物剪影内部连续并置树海、岩面及瀑线",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "style_identity-01",
+          "constraint": "让动物与地形共用轮廓和笔触，营造自然史绘图般的双重阅读",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "物种与地点",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "让动物与地形共用轮廓和笔触，营造自然史绘图般的双重阅读"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "color": {
+      "observations": [
+        {
+          "description": "主图为黑白灰，小型红蓝色块位于插图之外",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "color-01",
+          "constraint": "主画使用纸白、灰阶和墨黑建立层次",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "纸底冷暖",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "主画使用纸白、灰阶和墨黑建立层次"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "lighting": {
+      "observations": [
+        {
+          "description": "暗部随排线加密，空白形成云水",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "lighting-01",
+          "constraint": "用线密度与留白形成明暗层次",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "局部明暗走向",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "用线密度与留白形成明暗层次"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "composition": {
+      "observations": [
+        {
+          "description": "四幅纵列，各幅单动物，地景从足部向两侧摊开",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "composition-01",
+          "constraint": "每幅以孤立动物为主轮廓，低地平线和宽白边留出呼吸",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "姿态、朝向、分幅数量",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "每幅以孤立动物为主轮廓，低地平线和宽白边留出呼吸"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "scale": {
+      "observations": [
+        {
+          "description": "巨大的动物内嵌微小树冠与岩层",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "scale-01",
+          "constraint": "保证物种结构与微缩地景两个尺度均可辨",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "树与石的大小",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "保证物种结构与微缩地景两个尺度均可辨"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "painting_language": {
+      "observations": [
+        {
+          "description": "纤细交叉排线、短刻线和点描共同组织明暗",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "painting_language-01",
+          "constraint": "毛向、羽向与地貌线方向相接，使用手刻般线条",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "排线角度和间距",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "毛向、羽向与地貌线方向相接，使用手刻般线条"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "edges": {
+      "observations": [
+        {
+          "description": "眼鼻、角尖、喙等轮廓清楚，底部森林和水汽松散过渡",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "edges-01",
+          "constraint": "关键生理轮廓聚焦，云水和地面用断线融入白底",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "局部失边位置",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "关键生理轮廓聚焦，云水和地面用断线融入白底"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "finish": {
+      "observations": [
+        {
+          "description": "五官与山林内部细密，四周地面逐步变疏",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "finish-01",
+          "constraint": "高细节集中于动物面部和融合区，空白区保持清洁",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "细节重心",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "高细节集中于动物面部和融合区，空白区保持清洁"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "information_density": {
+      "observations": [
+        {
+          "description": "暗区密排线，浅区以纸白和稀线分隔",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "information_density-01",
+          "constraint": "在高频纹理内保留辨识所需的白形与大黑块",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "局部树冠疏密",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "在高频纹理内保留辨识所需的白形与大黑块"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "material_texture": {
+      "observations": [
+        {
+          "description": "细线略带颗粒与轻微断裂",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "material_texture-01",
+          "constraint": "保留纸上细干线的视觉质感",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "局部颗粒强度",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "保留纸上细干线的视觉质感"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "实际纸材未知"
+      ]
+    },
+    "subject_design": {
+      "observations": [
+        {
+          "description": "熊猫、猕猴、冠羽长喙鸟和有角牛形共同由自然地貌构成",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "subject_design-01",
+          "constraint": "保留物种关键识别点并用生态地貌替代部分身体结构",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "物种、道具与栖息地",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "保留物种关键识别点并用生态地貌替代部分身体结构"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "鸟和牛形动物的确切物种未知"
+      ]
+    },
+    "visual_anchors": {
+      "observations": [
+        {
+          "description": "熊猫眼斑、猕猴面部、鸟喙及牛角率先聚焦",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "visual_anchors-01",
+          "constraint": "每幅至少一处清晰动物特征和一处可辨自然地貌",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "识别点组合",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "每幅至少一处清晰动物特征和一处可辨自然地貌"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "tension": {
+      "observations": [
+        {
+          "description": "巨兽尺度与微缩森林、密线与白雾对照",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "tension-01",
+          "constraint": "保持动物与地貌双重阅读，以及密实与开阔的交替",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "山形与空白比例",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "保持动物与地貌双重阅读，以及密实与开阔的交替"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "print_characteristics": {
+      "observations": [
+        {
+          "description": "灰度来自线条、点描和纸白，细部有轻微墨迹不均",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "print_characteristics-01",
+          "constraint": "模拟单色版画的线性阶调和轻微局部墨差",
+          "reason": "保存动物和地景相互构成的视觉关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "印迹的局部强弱",
+          "allowed": "可按主题与画面结构调整",
+          "boundary": "模拟单色版画的线性阶调和轻微局部墨差"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "实际工艺、墨种未知"
+      ]
+    }
+  },
+  "source_elements": [
+    {
+      "element": "熊猫",
+      "visual_role": "用眼斑、耳与鼻锚定正面剪影",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "猕猴",
+      "visual_role": "手臂轮廓同时形成山脊",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "长喙冠羽鸟",
+      "visual_role": "弯长喙和冠羽建立侧面剪影",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "有角牛形动物",
+      "visual_role": "角和鼻口锚定厚重正面轮廓",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "图外红奖章与蓝品牌字标",
+      "visual_role": "与主体分离的展示附标",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    }
+  ]
+}
