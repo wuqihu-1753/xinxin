@@ -1,0 +1,399 @@
+{
+  "style_id": "VSCF-ACADEMIC-STACK-001",
+  "style_version": "1.0.0",
+  "style_name": "双色木刻感·人物堆叠信息图",
+  "identity_statement": "以双色实墨和负形刻线塑造学袍人物，让上、下角色共同构成可比较的百分比柱。",
+  "lineage": {
+    "parent": null,
+    "derived_from": null,
+    "change_type": "initial",
+    "changes": []
+  },
+  "sources": [
+    {
+      "reference_id": "ref-1",
+      "role": "style",
+      "locator": "image(20261206-134635).png",
+      "description": "西班牙大学教席男女比例的法文人物图表",
+      "availability": "current_turn"
+    }
+  ],
+  "systems": {
+    "style_identity": {
+      "observations": [
+        {
+          "description": "双专色版画感的人物堆叠统计图",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "style_identity-01",
+          "constraint": "人物本身充当百分比柱的两个图段",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "报道主题与群体",
+          "allowed": "可随主题与数据调整",
+          "boundary": "人物本身充当百分比柱的两个图段"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "color": {
+      "observations": [
+        {
+          "description": "冷灰紫上段、朱橙下段、白底与黑字",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "color-01",
+          "constraint": "上、下段颜色与标题关键词、图例和圆形标签一致",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "双色具体色值",
+          "allowed": "可随主题与数据调整",
+          "boundary": "上、下段颜色与标题关键词、图例和圆形标签一致"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "lighting": {
+      "observations": [
+        {
+          "description": "实色和平光占主导",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "lighting-01",
+          "constraint": "压低明暗塑形和投影，依靠墨面与刻线",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "纸面亮度",
+          "allowed": "可随主题与数据调整",
+          "boundary": "压低明暗塑形和投影，依靠墨面与刻线"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "composition": {
+      "observations": [
+        {
+          "description": "上方单行标题、中部长柱、底部名称与双色圆",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "composition-01",
+          "constraint": "等宽等距纵列，统一总高度和标签层级",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "列数与题名",
+          "allowed": "可随主题与数据调整",
+          "boundary": "等宽等距纵列，统一总高度和标签层级"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "scale": {
+      "observations": [
+        {
+          "description": "细高柱身、窄白沟、底端小圆",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "scale-01",
+          "constraint": "以高度编码数值，维持图段宽度与共同总高",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "画幅及栏宽",
+          "allowed": "可随主题与数据调整",
+          "boundary": "以高度编码数值，维持图段宽度与共同总高"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "painting_language": {
+      "observations": [
+        {
+          "description": "袍服内部有长白刀痕、帽纹密排线、袖口点刻",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "painting_language-01",
+          "constraint": "用实墨面加负形刻线塑造衣褶，点刻分布局部化",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "服装与道具",
+          "allowed": "可随主题与数据调整",
+          "boundary": "用实墨面加负形刻线塑造衣褶，点刻分布局部化"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "edges": {
+      "observations": [
+        {
+          "description": "剪影微颤，叠段处界线清晰",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "edges-01",
+          "constraint": "保持数据分界清楚，雕版粗糙度限于局部轮廓",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "轮廓粗细",
+          "allowed": "可随主题与数据调整",
+          "boundary": "保持数据分界清楚，雕版粗糙度限于局部轮廓"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "finish": {
+      "observations": [
+        {
+          "description": "五官与手势较细，长袍主体大块留墨",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "finish-01",
+          "constraint": "人物识别细节优先放在头、手和随身物件",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "刻线密度",
+          "allowed": "可随主题与数据调整",
+          "boundary": "人物识别细节优先放在头、手和随身物件"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "information_density": {
+      "observations": [
+        {
+          "description": "十列重复中保留不同姿态",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "information_density-01",
+          "constraint": "每个标签对应一列，刻痕不挤占读数区",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "类别数量",
+          "allowed": "可随主题与数据调整",
+          "boundary": "每个标签对应一列，刻痕不挤占读数区"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "material_texture": {
+      "observations": [
+        {
+          "description": "墨面有少量不均，白底洁净",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "material_texture-01",
+          "constraint": "哑光平涂与局部轻微印迹",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "微纹强度",
+          "allowed": "可随主题与数据调整",
+          "boundary": "哑光平涂与局部轻微印迹"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "纸张规格未知"
+      ]
+    },
+    "subject_design": {
+      "observations": [
+        {
+          "description": "人物持书、卷轴或佩章，上段长袍站姿，下段姿势随高度变化",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "subject_design-01",
+          "constraint": "人物在给定段高内调整姿势以适应数据，不通过改比例迁就人形",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "人物身份和动作",
+          "allowed": "可随主题与数据调整",
+          "boundary": "人物在给定段高内调整姿势以适应数据，不通过改比例迁就人形"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "visual_anchors": {
+      "observations": [
+        {
+          "description": "色彩分界阶梯与底部双色数据圆组成读取路径",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "visual_anchors-01",
+          "constraint": "保持标签、数值、柱段垂直对齐，双色圆作为数字容器",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "数字标签外形",
+          "allowed": "可随主题与数据调整",
+          "boundary": "保持标签、数值、柱段垂直对齐，双色圆作为数字容器"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "tension": {
+      "observations": [
+        {
+          "description": "长柱纪律与手刻姿势差异形成张力",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "tension-01",
+          "constraint": "统一几何约束，允许图段内部姿势与刀痕变化",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "节奏与姿态",
+          "allowed": "可随主题与数据调整",
+          "boundary": "统一几何约束，允许图段内部姿势与刀痕变化"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": []
+    },
+    "print_characteristics": {
+      "observations": [
+        {
+          "description": "可见双色平墨、白色刻痕、局部点刻",
+          "basis": "observed",
+          "reference_id": "ref-1"
+        }
+      ],
+      "locked": [
+        {
+          "rule_id": "print_characteristics-01",
+          "constraint": "模拟双色版画外观与轻微墨面不均",
+          "reason": "保持参考图的视觉语法和统计对应关系"
+        }
+      ],
+      "adaptive": [
+        {
+          "slot": "墨迹和刻纹尺度",
+          "allowed": "可随主题与数据调整",
+          "boundary": "模拟双色版画外观与轻微墨面不均"
+        }
+      ],
+      "confidence": "high",
+      "unknowns": [
+        "实际印刷设备、墨种和制版工艺未知"
+      ]
+    }
+  },
+  "source_elements": [
+    {
+      "element": "学袍人物",
+      "visual_role": "承载上下段比例",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "书卷、奖章与点刻袖口",
+      "visual_role": "区分姿态和版画细节",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "双色圆",
+      "visual_role": "容纳同列两项百分比",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    },
+    {
+      "element": "小号法文标题与校名",
+      "visual_role": "连接主题、类别与读数",
+      "carry_over": "only_if_theme_relevant_or_user_required"
+    }
+  ]
+}

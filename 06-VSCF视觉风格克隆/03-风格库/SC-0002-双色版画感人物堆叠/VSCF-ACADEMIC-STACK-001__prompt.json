@@ -1,0 +1,628 @@
+{
+  "schema_version": "1.0.0",
+  "task_type": "image_generation",
+  "style_profile": {
+    "style_id": "VSCF-ACADEMIC-STACK-001",
+    "style_version": "1.0.0",
+    "style_name": "双色木刻感·人物堆叠信息图",
+    "identity_statement": "以双色实墨和负形刻线塑造学袍人物，让上、下角色共同构成可比较的百分比柱。",
+    "lineage": {
+      "parent": null,
+      "derived_from": null,
+      "change_type": "initial",
+      "changes": []
+    },
+    "sources": [
+      {
+        "reference_id": "ref-1",
+        "role": "style",
+        "locator": "image(20261206-134635).png",
+        "description": "西班牙大学教席男女比例的法文人物图表",
+        "availability": "current_turn"
+      }
+    ],
+    "systems": {
+      "style_identity": {
+        "observations": [
+          {
+            "description": "双专色版画感的人物堆叠统计图",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "style_identity-01",
+            "constraint": "人物本身充当百分比柱的两个图段",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "报道主题与群体",
+            "allowed": "可随主题与数据调整",
+            "boundary": "人物本身充当百分比柱的两个图段"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "color": {
+        "observations": [
+          {
+            "description": "冷灰紫上段、朱橙下段、白底与黑字",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "color-01",
+            "constraint": "上、下段颜色与标题关键词、图例和圆形标签一致",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "双色具体色值",
+            "allowed": "可随主题与数据调整",
+            "boundary": "上、下段颜色与标题关键词、图例和圆形标签一致"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "lighting": {
+        "observations": [
+          {
+            "description": "实色和平光占主导",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "lighting-01",
+            "constraint": "压低明暗塑形和投影，依靠墨面与刻线",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "纸面亮度",
+            "allowed": "可随主题与数据调整",
+            "boundary": "压低明暗塑形和投影，依靠墨面与刻线"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "composition": {
+        "observations": [
+          {
+            "description": "上方单行标题、中部长柱、底部名称与双色圆",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "composition-01",
+            "constraint": "等宽等距纵列，统一总高度和标签层级",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "列数与题名",
+            "allowed": "可随主题与数据调整",
+            "boundary": "等宽等距纵列，统一总高度和标签层级"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "scale": {
+        "observations": [
+          {
+            "description": "细高柱身、窄白沟、底端小圆",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "scale-01",
+            "constraint": "以高度编码数值，维持图段宽度与共同总高",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "画幅及栏宽",
+            "allowed": "可随主题与数据调整",
+            "boundary": "以高度编码数值，维持图段宽度与共同总高"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "painting_language": {
+        "observations": [
+          {
+            "description": "袍服内部有长白刀痕、帽纹密排线、袖口点刻",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "painting_language-01",
+            "constraint": "用实墨面加负形刻线塑造衣褶，点刻分布局部化",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "服装与道具",
+            "allowed": "可随主题与数据调整",
+            "boundary": "用实墨面加负形刻线塑造衣褶，点刻分布局部化"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "edges": {
+        "observations": [
+          {
+            "description": "剪影微颤，叠段处界线清晰",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "edges-01",
+            "constraint": "保持数据分界清楚，雕版粗糙度限于局部轮廓",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "轮廓粗细",
+            "allowed": "可随主题与数据调整",
+            "boundary": "保持数据分界清楚，雕版粗糙度限于局部轮廓"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "finish": {
+        "observations": [
+          {
+            "description": "五官与手势较细，长袍主体大块留墨",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "finish-01",
+            "constraint": "人物识别细节优先放在头、手和随身物件",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "刻线密度",
+            "allowed": "可随主题与数据调整",
+            "boundary": "人物识别细节优先放在头、手和随身物件"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "information_density": {
+        "observations": [
+          {
+            "description": "十列重复中保留不同姿态",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "information_density-01",
+            "constraint": "每个标签对应一列，刻痕不挤占读数区",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "类别数量",
+            "allowed": "可随主题与数据调整",
+            "boundary": "每个标签对应一列，刻痕不挤占读数区"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "material_texture": {
+        "observations": [
+          {
+            "description": "墨面有少量不均，白底洁净",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "material_texture-01",
+            "constraint": "哑光平涂与局部轻微印迹",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "微纹强度",
+            "allowed": "可随主题与数据调整",
+            "boundary": "哑光平涂与局部轻微印迹"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": [
+          "纸张规格未知"
+        ]
+      },
+      "subject_design": {
+        "observations": [
+          {
+            "description": "人物持书、卷轴或佩章，上段长袍站姿，下段姿势随高度变化",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "subject_design-01",
+            "constraint": "人物在给定段高内调整姿势以适应数据，不通过改比例迁就人形",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "人物身份和动作",
+            "allowed": "可随主题与数据调整",
+            "boundary": "人物在给定段高内调整姿势以适应数据，不通过改比例迁就人形"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "visual_anchors": {
+        "observations": [
+          {
+            "description": "色彩分界阶梯与底部双色数据圆组成读取路径",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "visual_anchors-01",
+            "constraint": "保持标签、数值、柱段垂直对齐，双色圆作为数字容器",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "数字标签外形",
+            "allowed": "可随主题与数据调整",
+            "boundary": "保持标签、数值、柱段垂直对齐，双色圆作为数字容器"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "tension": {
+        "observations": [
+          {
+            "description": "长柱纪律与手刻姿势差异形成张力",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "tension-01",
+            "constraint": "统一几何约束，允许图段内部姿势与刀痕变化",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "节奏与姿态",
+            "allowed": "可随主题与数据调整",
+            "boundary": "统一几何约束，允许图段内部姿势与刀痕变化"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": []
+      },
+      "print_characteristics": {
+        "observations": [
+          {
+            "description": "可见双色平墨、白色刻痕、局部点刻",
+            "basis": "observed",
+            "reference_id": "ref-1"
+          }
+        ],
+        "locked": [
+          {
+            "rule_id": "print_characteristics-01",
+            "constraint": "模拟双色版画外观与轻微墨面不均",
+            "reason": "保持参考图的视觉语法和统计对应关系"
+          }
+        ],
+        "adaptive": [
+          {
+            "slot": "墨迹和刻纹尺度",
+            "allowed": "可随主题与数据调整",
+            "boundary": "模拟双色版画外观与轻微墨面不均"
+          }
+        ],
+        "confidence": "high",
+        "unknowns": [
+          "实际印刷设备、墨种和制版工艺未知"
+        ]
+      }
+    },
+    "source_elements": [
+      {
+        "element": "学袍人物",
+        "visual_role": "承载上下段比例",
+        "carry_over": "only_if_theme_relevant_or_user_required"
+      },
+      {
+        "element": "书卷、奖章与点刻袖口",
+        "visual_role": "区分姿态和版画细节",
+        "carry_over": "only_if_theme_relevant_or_user_required"
+      },
+      {
+        "element": "双色圆",
+        "visual_role": "容纳同列两项百分比",
+        "carry_over": "only_if_theme_relevant_or_user_required"
+      },
+      {
+        "element": "小号法文标题与校名",
+        "visual_role": "连接主题、类别与读数",
+        "carry_over": "only_if_theme_relevant_or_user_required"
+      }
+    ]
+  },
+  "migration": {
+    "migration_id": "VSCF-ACADEMIC-STACK-001-RECONSTRUCTION-001",
+    "base_style": {
+      "style_id": "VSCF-ACADEMIC-STACK-001",
+      "style_version": "1.0.0"
+    },
+    "format": {
+      "aspect_ratio": "1.08:1 approximate",
+      "orientation": "landscape",
+      "text_policy": "保留法文标题、校名和两位小数读数",
+      "background": "白底"
+    },
+    "user_constraints": [
+      "根据当前参考图复刻并给出中英文 JSON"
+    ],
+    "theme": {
+      "title": "Part des hommes et des femmes titulaires de chaire dans les universités espagnoles.",
+      "core_message": "比较十所大学教席持有者的男女构成",
+      "subjects": [
+        "学袍人物",
+        "书卷、奖章与点刻袖口",
+        "双色圆",
+        "小号法文标题与校名"
+      ],
+      "setting": "法文编辑信息图",
+      "actions_or_relationships": [
+        "每列合计100%",
+        "按男性占比从高到低排列"
+      ],
+      "recognition_cues": [
+        "冷紫上段、朱橙下段",
+        "法文标注与双色百分比圆"
+      ],
+      "exclusions": [
+        "其他学校或数据",
+        "改变排序和统计含义"
+      ],
+      "data": [
+        {
+          "university": "UNIVERSITÉ DE HUELVA",
+          "men_percent": 93.22,
+          "women_percent": 6.78
+        },
+        {
+          "university": "UNIVERSITÉ POLYTECHNIQUE DE CATALOGNE",
+          "men_percent": 91.63,
+          "women_percent": 8.37
+        },
+        {
+          "university": "UNIVERSITÉ POLYTECHNIQUE DE CARTHAGÈNE",
+          "men_percent": 89.13,
+          "women_percent": 10.87
+        },
+        {
+          "university": "UNIVERSITÉ DE CANTABRIE",
+          "men_percent": 88.05,
+          "women_percent": 11.95
+        },
+        {
+          "university": "UNIVERSITÉ ROI JUAN CARLOS",
+          "men_percent": 87.93,
+          "women_percent": 12.07
+        },
+        {
+          "university": "UNIVERSITÉ DE VALENCE",
+          "men_percent": 73.06,
+          "women_percent": 26.94
+        },
+        {
+          "university": "UNIVERSITÉ COMPLUTENSE DE MADRID",
+          "men_percent": 72.55,
+          "women_percent": 27.45
+        },
+        {
+          "university": "UNIVERSITÉ ROVIRA I VIRGILI",
+          "men_percent": 71.13,
+          "women_percent": 28.87
+        },
+        {
+          "university": "UNED",
+          "men_percent": 69.44,
+          "women_percent": 30.56
+        },
+        {
+          "university": "UNIVERSITÉ DE BURGOS",
+          "men_percent": 66.67,
+          "women_percent": 33.33
+        }
+      ],
+      "data_provenance": "由参考图转录，原统计年份和出处未知"
+    },
+    "adaptation": {
+      "locked_rule_ids": [
+        "style_identity-01",
+        "color-01",
+        "lighting-01",
+        "composition-01",
+        "scale-01",
+        "painting_language-01",
+        "edges-01",
+        "finish-01",
+        "information_density-01",
+        "material_texture-01",
+        "subject_design-01",
+        "visual_anchors-01",
+        "tension-01",
+        "print_characteristics-01"
+      ],
+      "element_mapping": [
+        {
+          "source_role": "承载上下段比例",
+          "target_element": "学袍人物",
+          "adaptation_reason": "本次复刻保留其阅读功能"
+        },
+        {
+          "source_role": "区分姿态和版画细节",
+          "target_element": "书卷、奖章与点刻袖口",
+          "adaptation_reason": "本次复刻保留其阅读功能"
+        },
+        {
+          "source_role": "容纳同列两项百分比",
+          "target_element": "双色圆",
+          "adaptation_reason": "本次复刻保留其阅读功能"
+        },
+        {
+          "source_role": "连接主题、类别与读数",
+          "target_element": "小号法文标题与校名",
+          "adaptation_reason": "本次复刻保留其阅读功能"
+        }
+      ],
+      "drift_check": [
+        {
+          "rule_id": "style_identity-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "color-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "lighting-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "composition-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "scale-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "painting_language-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "edges-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "finish-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "information_density-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "material_texture-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "subject_design-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "visual_anchors-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "tension-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        },
+        {
+          "rule_id": "print_characteristics-01",
+          "status": "preserved",
+          "note": "保留于提示词配置"
+        }
+      ]
+    }
+  },
+  "compiled_prompt": {
+    "zh": "生成约1.08:1横版双色版画感法文信息图。白底，十列等宽等距的人物堆叠柱，柱总高一致。冷灰紫上段为男性，朱橙下段为女性，高度严格按各自百分比计算。用纵向长袍、短段内的屈坐姿态、帽纹细线、袖口点刻、剪影白刻痕、书本与卷轴变化构成人物。保持平光、纯墨块、干净列距和轻微不规则刻边。顶部左对齐黑色小号粗斜体标题「Part des hommes et des femmes titulaires de chaire dans les universités espagnoles.」，hommes 用紫色，femmes 用朱橙。底部将每所大学的法文大写校名与对应柱对齐，同列下方放一个上紫下橙的等分圆形数字标签，白色数字显示两位小数和法式小数逗号；圆形只承载数字。左下图例为 Hommes / (en %) / Femmes。严格按下列从左到右顺序读取「男性 / 女性」：UNIVERSITÉ DE HUELVA 93,22 / 6,78；UNIVERSITÉ POLYTECHNIQUE DE CATALOGNE 91,63 / 8,37；UNIVERSITÉ POLYTECHNIQUE DE CARTHAGÈNE 89,13 / 10,87；UNIVERSITÉ DE CANTABRIE 88,05 / 11,95；UNIVERSITÉ ROI JUAN CARLOS 87,93 / 12,07；UNIVERSITÉ DE VALENCE 73,06 / 26,94；UNIVERSITÉ COMPLUTENSE DE MADRID 72,55 / 27,45；UNIVERSITÉ ROVIRA I VIRGILI 71,13 / 28,87；UNED 69,44 / 30,56；UNIVERSITÉ DE BURGOS 66,67 / 33,33。",
+    "en": "Create a roughly 1.08:1 landscape French editorial infographic with a two-ink relief-print look. White field, ten equally spaced and equally wide stacked portrait columns sharing one total height. Muted indigo-violet men above and vermilion-orange women below. Derive segment heights strictly from percentages. Adapt standing or seated poses inside the given heights, with elongated academic robes, fine cap hatching, stippled cuffs, white carved strokes, books and scrolls. Use flat lighting, solid ink blocks and subtle irregular edges. Top-left bold italic title: Part des hommes et des femmes titulaires de chaire dans les universités espagnoles. Set hommes in indigo and femmes in vermilion. Align uppercase French university names to their columns. Below each name place a circle split equally into violet and orange, holding white percentages formatted to two decimals with decimal commas. The circles serve as labels. Small lower-left legend: Hommes / (en %) / Femmes. Exact left-to-right order, men / women: UNIVERSITÉ DE HUELVA 93,22 / 6,78；UNIVERSITÉ POLYTECHNIQUE DE CATALOGNE 91,63 / 8,37；UNIVERSITÉ POLYTECHNIQUE DE CARTHAGÈNE 89,13 / 10,87；UNIVERSITÉ DE CANTABRIE 88,05 / 11,95；UNIVERSITÉ ROI JUAN CARLOS 87,93 / 12,07；UNIVERSITÉ DE VALENCE 73,06 / 26,94；UNIVERSITÉ COMPLUTENSE DE MADRID 72,55 / 27,45；UNIVERSITÉ ROVIRA I VIRGILI 71,13 / 28,87；UNED 69,44 / 30,56；UNIVERSITÉ DE BURGOS 66,67 / 33,33.",
+    "negative": [
+      "额外柱体 / extra columns",
+      "改变段高或数据 / distorted proportions or values",
+      "法文乱码 / garbled French",
+      "三维光泽 / glossy 3D",
+      "强阴影 / hard shadows",
+      "背景纹理过重 / heavy background texture"
+    ]
+  },
+  "validation": {
+    "structure": "checked",
+    "inheritance": "not_applicable",
+    "prompt_consistency": "checked",
+    "visual_review": "reviewed",
+    "notes": [
+      "参考图百分比逐组转录并核对每组合计100%。生成图可见十组数字一致；图段为生成式造型，未进行像素级比例校准。生成版标题和两色墨面较参考更重。"
+    ]
+  }
+}
