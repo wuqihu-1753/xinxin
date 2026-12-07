@@ -6,11 +6,11 @@ errors=[]; links=0
 protected=json.loads((R/'维护工具/原研究保护清单.json').read_text(encoding='utf-8'))
 for rel,h in protected.items():
     p=R/rel
-    if not p.is_file() and rel.startswith('08-XXX主题信息图形设计/'):
-        # 08主题模板归档后，保护清单中的历史路径映射到项目总目录内的新位置。
-        p=R/'3230608308+吴启虎-信息图形设计项目'/rel
     if not p.is_file():
-        errors.append(['missing protected file',rel])
+        # 08主题模板归档后，保护清单中的历史路径映射到项目总目录内的新位置。
+        if rel.startswith('08-XXX主题信息图形设计/'):
+            p=R/'3230608308+吴启虎-信息图形设计项目'/rel
+        if not p.is_file(): errors.append(['missing protected file',rel])
     else:
         data=p.read_bytes()
         expected=h if isinstance(h,str) else h['sha256']
