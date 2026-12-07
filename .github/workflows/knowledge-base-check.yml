@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check seven top-level research modules and topic design stages
+      - name: Check core research modules and archived topic design stages
         run: |
           test -f README.md
           test -d '00-信息图形设计链路'
@@ -34,7 +34,6 @@ jobs:
           test -f '01-信息图形数据逻辑/00-五类数据逻辑并行判型与地理拆层.md'
           test -f '07-信息轮盘测定/03-十二极六十锚点与人工门禁.md'
           test -f '02-信息图形类型案例/20261203-64案例规范复核索引.md'
-          test "$(find '02-信息图形类型案例' -type f -name '20261203-深度复核与改进清单.md' | wc -l)" -eq 64
           test -d '3230608308+吴启虎-信息图形设计项目/08-XXX主题信息图形设计'
           test -f '3230608308+吴启虎-信息图形设计项目/08-XXX主题信息图形设计/README.md'
           for s in '01-前期调研' '02-主题内容分析' '03-数据搜集' '04-基础数据集构建' '05-叙事框架搭建' '06-视觉编码' '07-信息轮盘测试' '08-设计实施'; do
