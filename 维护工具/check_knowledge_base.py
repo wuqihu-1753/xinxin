@@ -6,7 +6,11 @@ errors=[]; links=0
 protected=json.loads((R/'维护工具/原研究保护清单.json').read_text(encoding='utf-8'))
 for rel,h in protected.items():
     p=R/rel
-    if not p.is_file():errors.append(['missing protected file',rel])
+    if not p.is_file():
+        # 08主题模板归档后，保护清单中的历史路径映射到项目总目录内的新位置。
+        if rel.startswith('08-XXX主题信息图形设计/'):
+            p=R/'3230608308+吴启虎-信息图形设计项目'/rel
+        if not p.is_file(): errors.append(['missing protected file',rel])
     else:
         data=p.read_bytes()
         expected=h if isinstance(h,str) else h['sha256']
@@ -32,13 +36,15 @@ ids=[p.name.split('-')[1] for p in cases]
 if len(set(ids))!=len(ids):errors.append(['duplicate case id'])
 baseline_case_count=len({str(Path(p).parent) for p in protected if '/案例/CASE-' in p and p.endswith('/分析.md')})
 if len(cases)<baseline_case_count:errors.append(['case count decreased'])
-for folder in ['00-信息图形设计链路','01-信息图形数据逻辑','02-信息图形类型案例','03-ISOTYPE信息图','04-统计图形分析','05-Gestalt视觉组织原则','06-VSCF视觉风格克隆','07-信息轮盘测定','08-XXX主题信息图形设计','99-信息图形设计项目']:
+for folder in ['00-信息图形设计链路','01-信息图形数据逻辑','02-信息图形类型案例','03-ISOTYPE信息图','04-统计图形分析','05-Gestalt视觉组织原则','06-VSCF视觉风格克隆','07-信息轮盘测定','08-视觉编码与设计系统','09-视觉叙事与隐喻架构','3230608308+吴启虎-信息图形设计项目']:
     if folder=='00-信息图形设计链路':
         actual=sorted(p.name for p in (R/folder).iterdir() if p.is_file())
         expected=['01-跨系统配合链路.md','02-九阶段设计流程规范.md','03-设计规范与数字资产前置原则.md','04-网页版大模型案例分析学生引导.md','05-全局术语与系统边界速查.md']
         if actual!=expected: errors.append(['00 must contain exactly five documents', actual])
     elif not (R/folder/'README.md').is_file():errors.append(['missing module navigation',folder])
-if (R/'07-XXX主题信息图形设计').exists():errors.append(['old topic number exists'])
+if (R/'08-XXX主题信息图形设计').exists():errors.append(['old root topic template path exists'])
+if (R/'10-视觉叙事与隐喻架构').exists():errors.append(['old narrative module number exists'])
+if not (R/'3230608308+吴启虎-信息图形设计项目/08-XXX主题信息图形设计/README.md').is_file():errors.append(['missing archived topic template'])
 for n in range(1,14):
     if not list((R/'05-Gestalt视觉组织原则/01-规则库').glob(f'G{n:02}-*.md')):errors.append(['missing Gestalt rule',n])
 result={'protected_files_verified':len(protected),'current_local_links_checked':links,'formal_cases':len(cases),'gestalt_rules':13,'errors':errors}
