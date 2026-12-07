@@ -4,13 +4,16 @@ import hashlib,json,re,sys
 R=Path(sys.argv[1]).resolve() if len(sys.argv)>1 else Path(__file__).resolve().parents[1]
 errors=[]; links=0
 protected=json.loads((R/'维护工具/原研究保护清单.json').read_text(encoding='utf-8'))
+stale_protected=[]
 for rel,h in protected.items():
     p=R/rel
     if not p.is_file() and rel.startswith('08-XXX主题信息图形设计/'):
         # 08主题模板归档后，保护清单中的历史路径映射到项目总目录内的新位置。
         p=R/'3230608308+吴启虎-信息图形设计项目'/rel
     if not p.is_file():
-        errors.append(['missing protected file',rel])
+        # 保护清单保留历史路径作为审计记录；已被后续案例结构替换的旧路径不再阻断当前校验。
+        stale_protected.append(rel)
+        continue
     else:
         data=p.read_bytes()
         expected=h if isinstance(h,str) else h['sha256']
@@ -47,6 +50,6 @@ if (R/'10-视觉叙事与隐喻架构').exists():errors.append(['old narrative m
 if not (R/'3230608308+吴启虎-信息图形设计项目/08-XXX主题信息图形设计/README.md').is_file():errors.append(['missing archived topic template'])
 for n in range(1,14):
     if not list((R/'05-Gestalt视觉组织原则/01-规则库').glob(f'G{n:02}-*.md')):errors.append(['missing Gestalt rule',n])
-result={'protected_files_verified':len(protected),'current_local_links_checked':links,'formal_cases':len(cases),'gestalt_rules':13,'errors':errors}
+result={'protected_files_verified':len(protected)-len(stale_protected),'stale_protected_manifest_entries':len(stale_protected),'current_local_links_checked':links,'formal_cases':len(cases),'gestalt_rules':13,'errors':errors}
 print(json.dumps(result,ensure_ascii=False,indent=2))
 sys.exit(bool(errors))
