@@ -47,7 +47,7 @@ for folder in ['00-信息图形设计链路','01-信息图形数据逻辑','02-�
     elif not (R/folder/'README.md').is_file():errors.append(['missing module navigation',folder])
 if (R/'08-XXX主题信息图形设计').exists():errors.append(['old root topic template path exists'])
 if (R/'10-视觉叙事与隐喻架构').exists():errors.append(['old narrative module number exists'])
-if not (R/'3230608308+吴启虎-信息图形设计项目/08-XXX主题信息图形设计/README.md').is_file():errors.append(['missing archived topic template'])
+if not (R/'3230608308+吴启虎-信息图形设计项目/歼-10C结构图解信息图形设计/README.md').is_file():errors.append(['missing archived topic template'])
 for n in range(1,14):
     if not list((R/'05-Gestalt视觉组织原则/01-规则库').glob(f'G{n:02}-*.md')):errors.append(['missing Gestalt rule',n])
 result={'protected_files_verified':len(protected)-len(stale_protected),'stale_protected_manifest_entries':len(stale_protected),'current_local_links_checked':links,'formal_cases':len(cases),'gestalt_rules':13,'errors':errors}
