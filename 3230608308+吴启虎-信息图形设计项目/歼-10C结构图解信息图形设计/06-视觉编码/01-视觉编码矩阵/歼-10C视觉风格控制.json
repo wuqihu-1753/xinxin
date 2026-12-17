@@ -1,0 +1,74 @@
+{
+  "task_type": "style_transfer",
+  "style_name": "歼-10C｜报刊式机械解剖",
+  "format": {
+    "stage": "06 草案",
+    "media": "A3竖版印刷与可放大PDF",
+    "size_mm": [
+      297,
+      420
+    ],
+    "columns": 12,
+    "column_width_mm": 20.5,
+    "gutter_mm": 3,
+    "margin_mm": {
+      "horizontal": 9,
+      "vertical": 8
+    },
+    "area_percent": {
+      "header": 8,
+      "center": 44,
+      "left": 15,
+      "right": 15,
+      "attachments": 15,
+      "footer": 3
+    }
+  },
+  "style_identity": [
+    "报刊编辑",
+    "机械线描",
+    "灰阶塑形",
+    "珊瑚橙",
+    "开放圆弧"
+  ],
+  "color_system": {
+    "status": "近似试配，待打样",
+    "paper": "#FFFFFF",
+    "ink": "#1B1B1B",
+    "text": "#484848",
+    "reference": "#D6D6D6",
+    "index": "#E7795F",
+    "detail": "#F4D1C2"
+  },
+  "lighting_system": "均匀柔光，纸白留亮，结构暗部以排线塑形",
+  "composition_system": {
+    "title": "右上，保留项目标题字",
+    "main": "完整轮廓与等宽断弧，两侧说明就近回指",
+    "information_density": "短名配一句作用，长文入索引，附件在下方"
+  },
+  "scale_system": "保留相对方位，展示位移与实际比例分开，局部标明缩放状态",
+  "painting_language": {
+    "technique": "机械线描与矢量引线",
+    "edge_hierarchy": "深轮廓、浅参照、实线定位、虚线回指",
+    "finish_control": "精绘识别特征，简化非必要接缝",
+    "line_pt": {
+      "outline": 0.9,
+      "leader": 0.45,
+      "offset": 0.4
+    }
+  },
+  "material_system": "纸白与哑光石墨灰阶",
+  "subject_system": "国内歼-10C，整机定位，局部同号，24为全机旁注",
+  "anchor_system": "整机轮廓、右上标题、珊瑚橙检索提示",
+  "tension_system": "弧线与机械直线对照，密集说明与翼尖留白交替",
+  "negative_prompt": [
+    "时间刻度",
+    "变宽数量环",
+    "虚构统计图",
+    "未经核实的精确内部构造",
+    "霓虹光效",
+    "颗粒滤镜",
+    "引线跨越相邻部件",
+    "沿圆弧旋转正文"
+  ]
+}
