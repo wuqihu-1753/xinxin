@@ -1,0 +1,30 @@
+﻿table_id,field_name,source_header,source_column,semantic_type,storage_type,unit,definition,allowed_values,missing_rule,transformation
+structure,source_number,编号,A,名义型,string,不适用,原表标注编号；保留前导零，不作数值求和,保留原始文本,空串表示原表未提供；不得补0,不变；另用record_id作稳定键
+structure,name_raw,结构 / 舱段 / 系统名称,B,文本型,string,不适用,原表名称，可能含形态或材料等主张,保留原始文本,空串表示原表未提供；不得补0,后续分出展示名与独立主张；原文保留
+structure,position_raw,机体位置,C,文本型,string,不适用,原表部位描述，不是实测坐标,保留原始文本,空串表示原表未提供；不得补0,仅作文字定位；不推导真实内部几何
+structure,category_raw,解剖类别,D,名义型,string,不适用,原表分类标签,保留原始文本,空串表示原表未提供；不得补0,分类统一时另建映射，不覆盖原标签
+structure,description_raw,详细解剖图解说明,E,文本型,string,不适用,原表图解说明；可能包含多个待核验主张,保留原始文本,空串表示原表未提供；不得补0,按主张另建记录后分别提供证据
+parameter,module_raw,所属模块,A,名义型,string,不适用,原表所属模块,保留原始文本,空串表示原表未提供；不得补0,保留原标签
+parameter,parameter_name_raw,参数名称,B,文本型,string,不适用,原表参数名称，不保证与说明口径一致,保留原始文本,空串表示原表未提供；不得补0,结合补充说明核对观察对象
+parameter,value_raw,详细数值 / 规格,C,文本型,string,见unit_raw,原始数值或规格混合串，当前不是统一数值列,保留原始文本,空串表示原表未提供；不得补0,先拆指标、上下界、单位、工况，再按独立证据核验
+parameter,unit_raw,单位,D,文本型,string,不适用,原表单位，可能为复合单位或占位字符,保留原始文本,空串表示原表未提供；不得补0,按拆分后的单一指标逐条配单位
+parameter,confidence_raw,可信度分级,E,名义型,string,不适用,原作者自标可信度，不是本轮核验结果,公开估算；公开核实,空串表示原表未提供；不得补0,原样存储；独立review_status不得由此自动升级
+parameter,note_raw,口径与解剖补充说明,F,文本型,string,不适用,原表口径及补充说明,保留原始文本,空串表示原表未提供；不得补0,保留型号、条件与限制；冲突登记到问题清单
+equipment,category_raw,大类,A,名义型,string,不适用,原表装备大类,保留原始文本,空串表示原表未提供；不得补0,仅作内容编目
+equipment,name_raw,武器 / 吊舱名称,B,文本型,string,不适用,原表武器或吊舱名称,保留原始文本,空串表示原表未提供；不得补0,不因入表即认定适配歼-10C
+equipment,role_raw,定位与任务,C,文本型,string,不适用,原表用途描述,保留原始文本,空串表示原表未提供；不得补0,保留原文，不作为使用建议
+equipment,mode_raw,制导/工作方式,D,文本型,string,不适用,原表工作方式描述,保留原始文本,空串表示原表未提供；不得补0,作为待核验文本，不作性能推演
+equipment,specification_raw,射程/指标,E,文本型,string,不适用,原表指标混合串,保留原始文本,空串表示原表未提供；不得补0,暂不上定量比较图
+equipment,position_raw,典型挂点位置,F,文本型,string,不适用,原表位置或组合陈述,保留原始文本,空串表示原表未提供；不得补0,仅作来源线索，不推导挂载方案
+equipment,visual_note_raw,可视化与外观特征说明,G,文本型,string,不适用,原表外观或可视化说明,保留原始文本,空串表示原表未提供；不得补0,示意设计与实物证据分开登记
+hardpoint_group,numbers_raw,挂点编号,A,文本型,string,不适用,一条分组中的原始编号串；一行可能含多个编号,保留原始文本,空串表示原表未提供；不得补0,当前单位是分组记录，不能当单个位置
+hardpoint_group,position_raw,挂点位置,B,文本型,string,不适用,原表位置分组名称,保留原始文本,空串表示原表未提供；不得补0,保留原描述
+hardpoint_group,quantity_raw,数量,C,量化型,string,条目数,原表分组数量，不等于已核实的实机总数,保留原始文本,空串表示原表未提供；不得补0,仅允许整数解析；不得用合计证明布局
+hardpoint_group,attachment_raw,典型挂载武器 / 附件,D,文本型,string,不适用,原表附件类别或组合陈述,保留原始文本,空串表示原表未提供；不得补0,作为待核验文本，不建立推荐组合
+hardpoint_group,note_raw,挂点定位说明,E,文本型,string,不适用,原表位置解释,保留原始文本,空串表示原表未提供；不得补0,保留原说明并核对证据
+timeline,event_id,event_id,1,名义型,string,不适用,现有时间事件唯一编号,见字段定义,必填,沿用EVT编号
+timeline,event_date,event_date,2,时间型,string,不适用,事件发生日期，允许月精度或日精度,见字段定义,必填,不得补造月记录的日字段；不得混同文章发布日期
+timeline,date_precision,date_precision,3,名义型,string,不适用,事件日期的精度,月；日,必填,月=YYYY-MM；日=YYYY-MM-DD
+timeline,event,event,4,文本型,string,不适用,一条公开时间事件的现有描述,见字段定义,必填,原文保留；本轮未重新访问外部原页
+timeline,source_id,source_id,5,名义型,string,不适用,主来源编号,见字段定义,必填,关联来源登记.csv；不得填写多个编号
+timeline,corroborating_source_id,corroborating_source_id,6,名义型,string,不适用,现有辅助来源编号,见字段定义,允许空串,可空；多来源应改用证据关联表追加行

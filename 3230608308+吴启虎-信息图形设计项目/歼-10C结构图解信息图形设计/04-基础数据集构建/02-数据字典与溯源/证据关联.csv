@@ -1,0 +1,7 @@
+﻿evidence_id,record_id,source_id,relation_role,evidence_locator,review_status,checked_on,note
+EVD-001,EVT-001,SRC-002,primary,正文起首两段,inherited,,沿用阶段03索引及事件CSV；本轮未访问外部原页，不计为独立核验
+EVD-002,EVT-001,SRC-003,corroborating,正文起首两段,inherited,,沿用阶段03索引及事件CSV；本轮未访问外部原页，不计为独立核验
+EVD-003,EVT-002,SRC-002,primary,正文起首两段,inherited,,沿用阶段03索引及事件CSV；本轮未访问外部原页，不计为独立核验
+EVD-004,EVT-002,SRC-003,corroborating,正文起首两段,inherited,,沿用阶段03索引及事件CSV；本轮未访问外部原页，不计为独立核验
+EVD-005,EVT-003,SRC-006,primary,正文末段,inherited,,沿用阶段03索引及事件CSV；本轮未访问外部原页，不计为独立核验
+EVD-006,EVT-004,SRC-006,primary,正文末段,inherited,,沿用阶段03索引及事件CSV；本轮未访问外部原页，不计为独立核验

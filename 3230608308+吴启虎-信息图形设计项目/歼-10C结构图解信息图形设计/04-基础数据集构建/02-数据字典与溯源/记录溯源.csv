@@ -1,0 +1,89 @@
+﻿record_id,table_id,record_label,source_file,source_locator,source_id,original_confidence,review_status,display_status,reviewed_on
+J10C-STR-001,structure,扁身锥形透波雷达罩,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A5:E5,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-002,structure,有源相控阵火控雷达（AESA）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A6:E6,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-003,structure,机头光电探测系统（IRST）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A7:E7,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-004,structure,气泡式座舱盖（镀导电金膜）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A8:E8,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-005,structure,玻璃化座舱与零零弹射座椅,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A9:E9,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-006,structure,前机身航电设备舱与气密隔框,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A10:E10,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-007,structure,全动前翼（近距耦合鸭翼）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A11:E11,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-008,structure,DSI 蚌式进气道,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A12:E12,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-009,structure,23 mm 双管航炮与排烟窗,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A13:E13,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-010,structure,前/中央机身燃油舱,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A14:E14,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-011,structure,碳纤维三角主翼与整体油箱,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A15:E15,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-012,structure,主翼前缘机动襟翼与后缘襟副翼,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A16:E16,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-013,structure,前三点式起落架与复合材料舱门,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A17:E17,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-014,structure,发动机风扇与高压压气机段,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A18:E18,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-015,structure,短环形燃烧室与对转涡轮段,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A19:E19,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-016,structure,WS-10B 机匣、附件与 DEEC/FADEC,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A20:E20,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-017,structure,加力燃烧室与收敛–扩张可调喷口,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A21:E21,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-018,structure,单垂直尾翼与方向舵,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A22:E22,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-019,structure,机身尾部减速板,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A23:E23,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-020,structure,外倾式双腹鳍,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A24:E24,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-021,structure,尾设备舱与 360° 电子战/告警系统,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A25:E25,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-022,structure,翼尖与翼下武器挂架（1–8 号）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A26:E26,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-023,structure,进气道两侧与机腹中线挂架（9–11 号）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A27:E27,SRC-001,,unverified,hold,2026-12-19
+J10C-STR-024,structure,全机吸波涂层与结构隐身特征,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,1_解剖结构标注!A28:E28,SRC-001,,unverified,hold,2026-12-19
+J10C-PAR-001,parameter,机长,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A5:F5,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-002,parameter,翼展,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A6:F6,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-003,parameter,机高,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A7:F7,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-004,parameter,翼面积,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A8:F8,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-005,parameter,空重,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A9:F9,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-006,parameter,内部燃油量,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A10:F10,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-007,parameter,外挂副油箱总油量,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A11:F11,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-008,parameter,最大外挂载荷,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A12:F12,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-009,parameter,最大起飞重量,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A13:F13,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-010,parameter,最大使用过载,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A14:F14,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-011,parameter,速度等级,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A15:F15,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-PAR-012,parameter,最大飞行速度,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A16:F16,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-013,parameter,最大指示空速（表速）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A17:F17,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-014,parameter,实用升限,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A18:F18,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-015,parameter,最大爬升率,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A19:F19,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-016,parameter,标准最大航程,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A20:F20,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-017,parameter,带 3 副油箱航程,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A21:F21,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-018,parameter,转场航程,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A22:F22,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-019,parameter,作战半径（标准空空）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A23:F23,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-020,parameter,作战半径（空中加油）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A24:F24,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-021,parameter,主用发动机型号,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A25:F25,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-PAR-022,parameter,动力布局与构型,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A26:F26,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-PAR-023,parameter,加力推力,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A27:F27,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-024,parameter,中间推力（不加力）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A28:F28,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-025,parameter,整机空战推重比,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A29:F29,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-026,parameter,发动机自身推重比,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A30:F30,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-027,parameter,发动机几何尺寸与净重,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A31:F31,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-028,parameter,压气与涡轮级数,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A32:F32,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-029,parameter,热力与流量参数,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A33:F33,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-030,parameter,耗油率（中间 / 加力）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A34:F34,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-031,parameter,设计翻修 / 总寿命,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A35:F35,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-032,parameter,火控雷达体制,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A36:F36,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-PAR-033,parameter,雷达阵列与探测指标,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A37:F37,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-034,parameter,光电探测与电子告警,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A38:F38,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-PAR-035,parameter,座舱航电与人机界面,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A39:F39,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-PAR-036,parameter,隐身修形与正面 RCS,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A40:F40,SRC-001,公开估算,unverified,hold,2026-12-19
+J10C-PAR-037,parameter,首次公开亮相,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A41:F41,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-PAR-038,parameter,担负战斗值班,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A42:F42,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-EQP-001,equipment,PL-15（霹雳-15 自用型）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A5:G5,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-002,equipment,PL-12（霹雳-12）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A6:G6,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-003,equipment,PL-10（霹雳-10）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A7:G7,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-004,equipment,PL-8（霹雳-8 系列）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A8:G8,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-005,equipment,KD-88 空地导弹,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A9:G9,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-006,equipment,YJ-91（鹰击-91）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A10:G10,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-007,equipment,YJ-83K（鹰击-83K）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A11:G11,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-008,equipment,YJ-80（鹰击-80）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A12:G12,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-009,equipment,激光制导炸弹（如 250/500 kg 级）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A13:G13,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-010,equipment,卫星/惯性制导炸弹,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A14:G14,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-011,equipment,常规航空炸弹（高阻/低阻炸弹）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A15:G15,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-012,equipment,航空火箭弹巢（多联装火箭弹）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A16:G16,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-013,equipment,K/JDC-01A 光电瞄准吊舱,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A17:G17,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-014,equipment,电子战 / 自卫干扰吊舱,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A18:G18,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-015,equipment,机载副油箱（1600 L / 800 L）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A19:G19,SRC-001,,unverified,hold,2026-12-19
+J10C-EQP-016,equipment,23 mm 双管机炮,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A20:G20,SRC-001,,unverified,hold,2026-12-19
+J10C-HPG-001,hardpoint_group,翼尖挂架,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A25:E25,SRC-001,,unverified,hold,2026-12-19
+J10C-HPG-002,hardpoint_group,翼下外侧,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A26:E26,SRC-001,,unverified,hold,2026-12-19
+J10C-HPG-003,hardpoint_group,翼下中部,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A27:E27,SRC-001,,unverified,hold,2026-12-19
+J10C-HPG-004,hardpoint_group,翼下内侧,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A28:E28,SRC-001,,unverified,hold,2026-12-19
+J10C-HPG-005,hardpoint_group,进气道两侧,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A29:E29,SRC-001,,unverified,hold,2026-12-19
+J10C-HPG-006,hardpoint_group,机腹中线,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A30:E30,SRC-001,,unverified,hold,2026-12-19
+EVT-001,timeline,歼-10C 在建军90周年阅兵首次公开亮相,../01-规范化数据表/歼-10C公开时间节点_官方来源.csv,CSV record 2,SRC-002,,unverified,hold,2026-12-19
+EVT-002,timeline,歼-10C 开始担负战斗值班任务,../01-规范化数据表/歼-10C公开时间节点_官方来源.csv,CSV record 3,SRC-002,,unverified,hold,2026-12-19
+EVT-003,timeline,空军八一飞行表演队正式换装歼-10C表演机,../01-规范化数据表/歼-10C公开时间节点_官方来源.csv,CSV record 4,SRC-006,,unverified,hold,2026-12-19
+EVT-004,timeline,表演队换装后在长春航空展首次于国内公开亮相,../01-规范化数据表/歼-10C公开时间节点_官方来源.csv,CSV record 5,SRC-006,,unverified,hold,2026-12-19

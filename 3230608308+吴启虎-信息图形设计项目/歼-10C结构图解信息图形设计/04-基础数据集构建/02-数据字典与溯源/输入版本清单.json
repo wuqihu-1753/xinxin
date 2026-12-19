@@ -1,0 +1,66 @@
+{
+  "dataset_version": "j10c-provenance-20261219-v1",
+  "registered_on": "2026-12-19",
+  "files": [
+    {
+      "path": "../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx",
+      "sha256": "dd06097e11984101420b31036ea34d90dc64dee57dd772afbb0ccdd8f5a99e02"
+    },
+    {
+      "path": "../01-规范化数据表/歼-10C公开时间节点_官方来源.csv",
+      "sha256": "c476479371205500c498b753ec1a50db57ea7554b0f361c0d09ec70370a20f2e"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "structure",
+      "source_file": "../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx",
+      "sheet": "1_解剖结构标注",
+      "header_row": 4,
+      "first_row": 5,
+      "last_row": 28,
+      "column_count": 5,
+      "record_count": 24
+    },
+    {
+      "table_id": "parameter",
+      "source_file": "../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx",
+      "sheet": "2_核心参数全表",
+      "header_row": 4,
+      "first_row": 5,
+      "last_row": 42,
+      "column_count": 6,
+      "record_count": 38
+    },
+    {
+      "table_id": "equipment",
+      "source_file": "../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx",
+      "sheet": "3_全谱系武器与挂点",
+      "header_row": 4,
+      "first_row": 5,
+      "last_row": 20,
+      "column_count": 7,
+      "record_count": 16
+    },
+    {
+      "table_id": "hardpoint_group",
+      "source_file": "../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx",
+      "sheet": "3_全谱系武器与挂点",
+      "header_row": 24,
+      "first_row": 25,
+      "last_row": 30,
+      "column_count": 5,
+      "record_count": 6
+    },
+    {
+      "table_id": "timeline",
+      "source_file": "../01-规范化数据表/歼-10C公开时间节点_官方来源.csv",
+      "sheet": "",
+      "header_row": 1,
+      "first_row": 2,
+      "last_row": 5,
+      "column_count": 6,
+      "record_count": 4
+    }
+  ]
+}
