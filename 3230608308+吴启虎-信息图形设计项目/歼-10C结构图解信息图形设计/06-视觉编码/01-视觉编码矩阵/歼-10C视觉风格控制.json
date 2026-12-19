@@ -2,64 +2,65 @@
   "task_type": "style_transfer",
   "style_name": "歼-10C｜报刊式机械解剖",
   "format": {
-    "stage": "06 草案",
-    "media": "A3竖版印刷与可放大PDF",
+    "stage": "06 成图对齐版；事实与印刷审核待完成",
+    "media": "A3竖版；900dpi PNG与待验证矢量PDF",
     "size_mm": [
       297,
       420
     ],
-    "columns": 12,
-    "column_width_mm": 20.5,
-    "gutter_mm": 3,
-    "margin_mm": {
-      "horizontal": 9,
-      "vertical": 8
-    },
-    "area_percent": {
-      "header": 8,
-      "center": 44,
-      "left": 15,
-      "right": 15,
-      "attachments": 15,
-      "footer": 3
-    }
+    "pixels": [
+      10524,
+      14882
+    ],
+    "color_profile": "sRGB",
+    "horizontal_margin_mm": 9,
+    "structure_zone_mm": [
+      0,
+      280
+    ],
+    "equipment_zone_mm": [
+      280,
+      420
+    ],
+    "grid": "随主体适配的多宽图注、装备双侧列、底部六组"
   },
   "style_identity": [
     "报刊编辑",
-    "机械线描",
-    "灰阶塑形",
-    "珊瑚橙",
+    "灰阶三维拆解",
+    "暗红标题",
+    "橙红检索",
     "开放圆弧"
   ],
   "color_system": {
-    "status": "近似试配，待打样",
     "paper": "#FFFFFF",
     "ink": "#1B1B1B",
     "text": "#484848",
-    "reference": "#D6D6D6",
-    "index": "#E7795F",
-    "detail": "#F4D1C2"
+    "equipment_text": "#383838",
+    "title": "#AB2428",
+    "component_title": "#902629",
+    "index": "#D94B3B",
+    "reference": "#D6D6D6"
   },
-  "lighting_system": "均匀柔光，纸白留亮，结构暗部以排线塑形",
+  "lighting_system": "沿用低饱和三维渲染明暗",
   "composition_system": {
-    "title": "右上，保留项目标题字",
-    "main": "完整轮廓与等宽断弧，两侧说明就近回指",
-    "information_density": "短名配一句作用，长文入索引，附件在下方"
+    "title": "左上用户标题图像",
+    "main": "上部拆解主图与周边图注",
+    "equipment": "下部扇形陈列与双侧说明",
+    "information_density": "沿用成图多句说明，正文小字号待打印验证"
   },
   "scale_system": "保留相对方位，展示位移与实际比例分开，局部标明缩放状态",
   "painting_language": {
-    "technique": "机械线描与矢量引线",
-    "edge_hierarchy": "深轮廓、浅参照、实线定位、虚线回指",
-    "finish_control": "精绘识别特征，简化非必要接缝",
+    "technique": "三维渲染与矢量引线",
+    "edge_hierarchy": "模型轮廓、实线定位、局部虚线关联",
     "line_pt": {
-      "outline": 0.9,
       "leader": 0.45,
-      "offset": 0.4
-    }
+      "detail": 0.4
+    },
+    "endpoint_diameter_mm": 1.2
   },
-  "material_system": "纸白与哑光石墨灰阶",
-  "subject_system": "国内歼-10C，整机定位，局部同号，24为全机旁注",
-  "anchor_system": "整机轮廓、右上标题、珊瑚橙检索提示",
+  "material_system": "白底、低饱和灰色模型",
+  "subject_system": "图面阅读序号01–24独立于原始S01–24；全机属性为图06/S24",
+  "anchor_system": "左上标题、拆解主图、下部装备扇形",
   "tension_system": "弧线与机械直线对照，密集说明与翼尖留白交替",
   "negative_prompt": [
     "时间刻度",
@@ -70,5 +71,116 @@
     "颗粒滤镜",
     "引线跨越相邻部件",
     "沿圆弧旋转正文"
-  ]
+  ],
+  "number_mapping": [
+    {
+      "printed": "01",
+      "source_id": "S16"
+    },
+    {
+      "printed": "02",
+      "source_id": "S15"
+    },
+    {
+      "printed": "03",
+      "source_id": "S18"
+    },
+    {
+      "printed": "04",
+      "source_id": "S17"
+    },
+    {
+      "printed": "05",
+      "source_id": "S14"
+    },
+    {
+      "printed": "06",
+      "source_id": "S24"
+    },
+    {
+      "printed": "07",
+      "source_id": "S21"
+    },
+    {
+      "printed": "08",
+      "source_id": "S04"
+    },
+    {
+      "printed": "09",
+      "source_id": "S10"
+    },
+    {
+      "printed": "10",
+      "source_id": "S19"
+    },
+    {
+      "printed": "11",
+      "source_id": "S05"
+    },
+    {
+      "printed": "12",
+      "source_id": "S20"
+    },
+    {
+      "printed": "13",
+      "source_id": "S03"
+    },
+    {
+      "printed": "14",
+      "source_id": "S02"
+    },
+    {
+      "printed": "15",
+      "source_id": "S12"
+    },
+    {
+      "printed": "16",
+      "source_id": "S11"
+    },
+    {
+      "printed": "17",
+      "source_id": "S08"
+    },
+    {
+      "printed": "18",
+      "source_id": "S01"
+    },
+    {
+      "printed": "19",
+      "source_id": "S13"
+    },
+    {
+      "printed": "20",
+      "source_id": "S09"
+    },
+    {
+      "printed": "21",
+      "source_id": "S07"
+    },
+    {
+      "printed": "22",
+      "source_id": "S22"
+    },
+    {
+      "printed": "23",
+      "source_id": "S06"
+    },
+    {
+      "printed": "24",
+      "source_id": "S23"
+    }
+  ],
+  "type_pt": {
+    "section": 18.6,
+    "component_nominal": 9.7,
+    "structure_body_approx": 7,
+    "equipment_body": 5.5,
+    "footer_body": 6.26
+  },
+  "validation": {
+    "print_readability": "pending",
+    "technical_evidence": "pending",
+    "licenses": "pending",
+    "vector_pdf": "pending"
+  }
 }
