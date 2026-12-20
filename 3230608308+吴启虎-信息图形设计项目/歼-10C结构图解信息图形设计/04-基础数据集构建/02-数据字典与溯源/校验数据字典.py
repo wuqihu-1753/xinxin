@@ -238,6 +238,18 @@ def validate(base):
         check(bool(part['原表值']) and part['原表值'] in sheet.get(cell,''), parent + ': 未匹配原文')
         check(part['关系'] == {'总压比':'大于','涡轮旋转关系':'描述'}.get(part['字段'],'等于'), parent + ': 关系错误')
         check(part['状态']=='待核' and bool(part['单位']), parent + ': 状态或单位错误')
+    decisions = read_rows(base / '口径裁定.csv')
+    check(collections.Counter(x['record_id'] for x in decisions) == {'P01':2,'P07':2,'E08':1}, '裁定行缺失')
+    check(all(not x['规范值'] for x in decisions), '未获支持的数值不得转入规范字段')
+    unique(decisions, ['record_id', '规范字段'], '裁定项')
+    events = read_rows(base / '已核事件摘录.csv')
+    links_ok = {(x['record_id'], x['source_id'], x['evidence_id']) for x in evidence if x['review_status']=='checked'}
+    check(len(events)==4 and {x['event_id'] for x in events}=={k for k in index if k.startswith('EVT-')}, '事件缺失或重复')
+    for event in events:
+        key = event['event_id']
+        check((key,event['source_id'],event['evidence_id']) in links_ok, key + ': 缺证据')
+        check(source_map.get(event['source_id'],{}).get('uri')==event['source_url'], key + ': 网址不符')
+        check(index.get(key,{}).get('label') == event['event'], key + ': 事件不符')
     for issue in issues:
         check(issue['priority'] in {'P0', 'P1', 'P2'}, issue['issue_id'] + ': 优先级错误')
         check(issue['table_id'] in set(tables) | {'all'}, issue['issue_id'] + ': 逻辑表错误')
