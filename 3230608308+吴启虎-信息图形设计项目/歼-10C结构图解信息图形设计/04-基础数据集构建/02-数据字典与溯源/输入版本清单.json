@@ -1,6 +1,6 @@
 {
-  "dataset_version": "j10c-provenance-20261219-v1",
-  "registered_on": "2026-12-19",
+  "dataset_version": "j10c-provenance-20261220-v2",
+  "registered_on": "2026-12-20",
   "files": [
     {
       "path": "../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx",

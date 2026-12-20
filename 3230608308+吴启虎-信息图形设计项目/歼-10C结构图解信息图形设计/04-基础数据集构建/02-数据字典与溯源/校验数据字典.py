@@ -207,6 +207,25 @@ def validate(base):
         if r['display_status'] == 'ready':
             check(r['review_status'] == 'verified', rid + ': 未核验不得上图')
             check(not any(i['priority'] == 'P0' and i['status'] != 'resolved' and i['table_id'] in {'all', r['table_id']} for i in issues), rid + ': 所属表仍有未解决P0问题，需人工细分问题范围')
+    def read_rows(path):
+        with path.open(encoding='utf-8-sig', newline='') as f:
+            return list(csv.DictReader(f))
+
+    entries = read_rows(base.parent / '01-规范化数据表' / '基础数据集.csv')
+    index = {r['record_id']: r for r in entries}
+    check(len(entries) == len(index) == len(records), '基础数据集数量或主键异常')
+    scopes = {'S': '结构标注', 'G': '位置分组', 'P': '参数条目', 'E': '装备条目', 'EVT': '历史事件'}
+    states = {'unverified': '待核', 'conflict': '口径冲突', 'verified': '事件已核', 'rejected': '驳回'}
+    for r in records:
+        rid = r['record_id']
+        key = rid if rid.startswith('EVT-') else {'structure':'S', 'parameter':'P', 'equipment':'E', 'hardpoint_group':'G'}.get(r['table_id'], '?') + rid[-2:]
+        item = index.get(key, {})
+        scope = '全机属性' if key == 'S24' else scopes.get(item.get('kind'))
+        check(item.get('object_scope') == scope and scope, key + ': 对象范围错误')
+        check(item.get('review') == states.get(r['review_status']), key + ': 审核状态不同步')
+        check(item.get('source_id') == r['source_id'], key + ': 来源错误')
+    template = read_rows(base.parents[1] / '03-数据搜集' / '来源台账模板.csv')
+    check(not any(row['source_id'] in source_map for row in template), '模板来源编号冲突')
     for issue in issues:
         check(issue['priority'] in {'P0', 'P1', 'P2'}, issue['issue_id'] + ': 优先级错误')
         check(issue['table_id'] in set(tables) | {'all'}, issue['issue_id'] + ': 逻辑表错误')
