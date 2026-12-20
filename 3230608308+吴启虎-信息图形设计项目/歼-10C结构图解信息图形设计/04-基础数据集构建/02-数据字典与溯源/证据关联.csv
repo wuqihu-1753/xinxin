@@ -12,3 +12,7 @@ EVD-010,EVT-004,SRC-008,corroborating,长春7月26日电首段,checked,2026-12-2
 EVD-011,EVT-003,SRC-007,corroborating,5月16日空军发言人介绍,insufficient,,确认换装事实但未指明月份
 EVD-012,J10C-PAR-037,SRC-003,corroborating,正文第二段末句,checked,2026-12-20,C41月份与EVT-001相同；仅核对事件与月份
 EVD-013,J10C-PAR-038,SRC-004,corroborating,4月16日电及采访首段,checked,2026-12-20,C42日期与EVT-002相同；仅核对开始值班日期
+EVD-014,J10C-STR-002,SRC-009,corroborating,战场感知段落,insufficient,2026-12-20,仅支持有源相控阵雷达类别；不能证明组件数量与距离指标
+EVD-015,J10C-STR-007,SRC-009,corroborating,鸭式布局访谈和继承经典布局段,insufficient,2026-12-20,仅支持近距耦合鸭式布局；不能证明具体机构及运动范围
+EVD-016,J10C-STR-008,SRC-009,corroborating,总设计师比较新旧进气道段,insufficient,2026-12-20,仅支持蚌式进气道外形；不能证明内部几何和具体性能
+EVD-017,J10C-STR-021,SRC-009,corroborating,电子战系统介绍段,insufficient,2026-12-20,仅支持电子战系统的存在；不能证明设备安装位置和覆盖角度
