@@ -226,6 +226,18 @@ def validate(base):
         check(item.get('source_id') == r['source_id'], key + ': 来源错误')
     template = read_rows(base.parents[1] / '03-数据搜集' / '来源台账模板.csv')
     check(not any(row['source_id'] in source_map for row in template), '模板来源编号冲突')
+    parts = read_rows(base / '复合字段拆分.csv')
+    unique(parts, ['母记录','字段'], '拆分表')
+    check(collections.Counter(r['母记录'] for r in parts) == {'P27':3,'P28':7,'P29':4}, '拆分项数量错误')
+    param = tables['parameter']
+    sheet = inputs[param['source_file']][param['sheet']]
+    for part in parts:
+        parent = part['母记录']
+        cell = part['来源单元格']
+        check(cell == 'C'+index.get(parent, {}).get('source_row',''), parent + ': 来源错位')
+        check(bool(part['原表值']) and part['原表值'] in sheet.get(cell,''), parent + ': 未匹配原文')
+        check(part['关系'] == {'总压比':'大于','涡轮旋转关系':'描述'}.get(part['字段'],'等于'), parent + ': 关系错误')
+        check(part['状态']=='待核' and bool(part['单位']), parent + ': 状态或单位错误')
     for issue in issues:
         check(issue['priority'] in {'P0', 'P1', 'P2'}, issue['issue_id'] + ': 优先级错误')
         check(issue['table_id'] in set(tables) | {'all'}, issue['issue_id'] + ': 逻辑表错误')

@@ -59,8 +59,8 @@ J10C-PAR-033,parameter,雷达阵列与探测指标,../01-规范化数据表/歼-
 J10C-PAR-034,parameter,光电探测与电子告警,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A38:F38,SRC-001,公开核实,unverified,hold,2026-12-19
 J10C-PAR-035,parameter,座舱航电与人机界面,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A39:F39,SRC-001,公开核实,unverified,hold,2026-12-19
 J10C-PAR-036,parameter,隐身修形与正面 RCS,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A40:F40,SRC-001,公开估算,unverified,hold,2026-12-19
-J10C-PAR-037,parameter,首次公开亮相,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A41:F41,SRC-001,公开核实,unverified,hold,2026-12-19
-J10C-PAR-038,parameter,担负战斗值班,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A42:F42,SRC-001,公开核实,unverified,hold,2026-12-19
+J10C-PAR-037,parameter,首次公开亮相,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A41:F41,SRC-001,公开核实,verified,hold,2026-12-20
+J10C-PAR-038,parameter,担负战斗值班,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,2_核心参数全表!A42:F42,SRC-001,公开核实,verified,hold,2026-12-20
 J10C-EQP-001,equipment,PL-15（霹雳-15 自用型）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A5:G5,SRC-001,,unverified,hold,2026-12-19
 J10C-EQP-002,equipment,PL-12（霹雳-12）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A6:G6,SRC-001,,unverified,hold,2026-12-19
 J10C-EQP-003,equipment,PL-10（霹雳-10）,../01-规范化数据表/歼-10C_解剖信息图完整版.xlsx,3_全谱系武器与挂点!A7:G7,SRC-001,,unverified,hold,2026-12-19
