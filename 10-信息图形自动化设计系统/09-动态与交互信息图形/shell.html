@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>图形工作台 · 吴启虎</title>
+<style>/*CSS*/</style>
+<body>
+<header><b class="logo" aria-hidden="true"><i></i><i></i><i></i></b><strong>图形工作台</strong><small>XINXIN &nbsp; / &nbsp; 10</small><span class="grow"></span><span class="safe">离线处理　数据留在本机</span><button id="save">保存方案</button><button id="svg" class="primary">导出 SVG ↓</button></header>
+<main><aside>
+<nav><button id="modelBtn" aria-pressed="true">三维图解</button><button id="chartBtn" aria-pressed="false">数据制图</button></nav>
+<details class="library"><summary>查阅 65 个案例和 32 种图表</summary>
+<label>输入题名、编号或图表关键词<input type="search" id="query" placeholder="例如 三维、比较、时间"></label>
+<label>案例图面摘录<select id="caseList"></select></label>
+<button id="useCase">导入案例数据</button> <a id="readCase" target="_blank" rel="noopener noreferrer">原图 ↗</a>
+<p>仅按图面记录计数。读值前请核对单位、范围和分母。原图链接需联网。</p>
+<label>RAWGraphs 选型参考<select id="rawList"></select></label><p id="rawHint"></p>
+</details>
+<section><h2>01　输入</h2>
+<label>样本与记录<select id="sample"></select></label>
+<div class="row"><button id="open">打开本地文件</button><button id="reset">重置</button></div>
+<input type="file" accept=".csv,.tsv,.json,.txt" id="file" hidden>
+<p id="fileHelp">支持 CSV、TSV、方案 JSON 和 Blender 导出的点云。</p>
+<div class="data" hidden><details><summary>粘贴或修改数据</summary><textarea id="paste" spellcheck="false" aria-label="数据原文"></textarea><button id="apply">读取表格</button></details></div>
+</section>
+<section class="space"><h2>02　模型视角</h2>
+<label>水平旋转 <output id="az"></output><input id="angle" type="range" min="-180" max="180" value="26"></label>
+<label>俯仰角度 <output id="el"></output><input id="tilt" type="range" min="-85" max="85" value="37"></label>
+<label>高亮分组<select id="focus"></select></label>
+<p>拖动图面旋转模型。选择图注或按回车，可查看该组的资料状态。</p></section>
+<section class="data" hidden><h2>02　字段与图形</h2>
+<div class="row"><label>图形<select id="kind"></select></label><label>口径<select id="mode"><option value="value">逐条读值</option><option value="count">计数行数</option><option value="sum">按组求和</option></select></label></div>
+<label>分类或横轴<select id="x"></select></label><label id="yl">数值或纵轴<select id="y"></select></label>
+<label id="third"><span id="thirdName">第二数值</span><select id="other"></select></label>
+<label><input type="checkbox" id="sort"> 按数值从高到低</label>
+<details><summary>查看自动选图依据</summary><p id="reason"></p><button id="suggest">采用推荐</button></details></section>
+<section><h2>03　图面与来源</h2>
+<label>标题<input type="text" maxlength="60" id="title"></label>
+<label class="data" hidden>单位<input type="text" maxlength="20" id="unit"></label>
+<label>来源说明<input type="text" id="source" maxlength="160"></label>
+<label>配色<select id="theme"></select></label></section>
+</aside>
+<article><div class="tools"><span id="stats"></span><span class="grow"></span><button class="data" id="compare" hidden>对比方案</button><button id="png">导出 PNG</button><button id="print">打印 / PDF</button></div>
+<div role="alert" id="error" hidden></div>
+<div id="stage"><div id="art"></div></div>
+<section class="notes"><h2>检查与回查</h2><div aria-live="polite" id="warnings"></div><div id="info" aria-live="polite"></div>
+<details class="data" hidden><summary id="summary">原始记录</summary><div class="scroll"><table id="records"></table></div></details></section>
+<footer>吴启虎　·　信息图形设计　 /　数据、图注与版式需人工复核</footer>
+</article></main>
+<script>/*BUNDLE*/</script></body></html>

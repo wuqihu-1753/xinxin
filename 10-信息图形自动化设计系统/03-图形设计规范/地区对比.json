@@ -1,0 +1,10 @@
+{
+  "kind": "bar",
+  "mode": "value",
+  "x": 0,
+  "y": 2,
+  "unit": "%",
+  "theme": "coast",
+  "sort": true,
+  "paired": true
+}

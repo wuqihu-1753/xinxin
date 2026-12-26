@@ -1,0 +1,15 @@
+name: Infographic Studio
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check charts, case catalog, annotations and offline build
+        run: node "10-信息图形自动化设计系统/08-自动化质量审核/check.mjs"
