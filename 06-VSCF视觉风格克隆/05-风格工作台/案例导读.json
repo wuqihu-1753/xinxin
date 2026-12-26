@@ -1,0 +1,131 @@
+{
+  "SC-0001": {
+    "tag": "抽象节奏",
+    "subject": "朱红点列与透明条带",
+    "use": "抽象封面、时间节奏、非定量背景",
+    "phrase": "把疏密画成节奏",
+    "insight": "左侧留白，右侧点列聚集。硬边粉色竖片与向下洇散的朱红墨尾形成对照，边缘黄圆把视线拉回画面。",
+    "caveat": "朱红偏饱和，部分点列位移。左下刻度难以辨读，边缘黄圆有裁切，不能据此计数。文字复盘记录了验证，任务 JSON 仍标记未审核。",
+    "replace": "按新主题重排点列。舍弃原点位、黄圆数量和装饰刻度。",
+    "chart": "在独立底层表现节奏。实际数值点、单位与刻度放在清晰的矢量层。",
+    "next": "城市一昼夜的雨声节奏",
+    "probe": "关闭墨晕后检查零值、缺失与边界点能否分辨，打开后复查点数。",
+    "core": "冷白底与透明粉色条带之间，安排暗朱红点列和极少量亮黄焦点。让硬边切片与柔软墨尾形成疏密节奏。",
+    "coreEn": "Set dark vermilion traces and rare yellow accents against cool white and translucent pink strips. Alternate hard cuts and soft ink tails in a sparse-to-dense rhythm.",
+    "palette": [
+      "#F1F1F3",
+      "#EBC9C7",
+      "#EC9890",
+      "#AC1820",
+      "#FFE400"
+    ]
+  },
+  "SC-0002": {
+    "tag": "比例编码",
+    "subject": "西班牙十校教席构成",
+    "use": "二分构成、职业群像、编辑信息图",
+    "phrase": "让人物服从比例",
+    "insight": "上段冷灰紫、下段朱橙，白色刻线勾出长袍。人物姿态随段高改变，柱底平分的双色圆用来放两项读数。",
+    "caveat": "十组数字各自相加为 100%。人物轮廓的自然起伏会干扰分界读数。原统计年份和出处待核，底稿只能复现档案输入。",
+    "replace": "换掉大学、学袍、法文标签和全部旧数值。新主题按数据重新决定姿势。",
+    "chart": "先核对分母和类别顺序，按百分比建立矩形裁切区，再置入人物。极窄段改用实色与外置标签。",
+    "next": "不同社区步行与骑行的通勤构成（仅比较这两种方式）",
+    "probe": "用 0%、1%、50%、99%、100% 与长类别名试排，核对每条边界和标签。",
+    "core": "用白底、冷灰紫与朱橙两版实墨，白色负形刻线顺应新主体的结构。重复单元保持等宽和清楚的白沟。",
+    "coreEn": "Print cool violet and vermilion on white. Carve negative white strokes along the new forms and separate equal-width units with clear gutters.",
+    "palette": [
+      "#FEFEFE",
+      "#CECDE0",
+      "#4C4683",
+      "#2A2750",
+      "#F2441A"
+    ]
+  },
+  "SC-0003": {
+    "tag": "双重意象",
+    "subject": "动物地景四联画",
+    "use": "生态主题、知识插图、双重意象",
+    "phrase": "远看是轮廓，近看是地景",
+    "insight": "熊猫、猕猴、长喙鸟与牛形动物由微缩山林组成。眼、喙与角稳住外形，毛羽和崖壁共用刻线，纸白留出水雾。",
+    "caveat": "熊猫上缘含推测补全。纸色偏暖，树木和瀑布重复出现，局部地景容易抢过物种特征。",
+    "replace": "重选外轮廓与内部场景的连接点。四联数量、物种、森林、奖标和品牌均不继承。",
+    "chart": "用于概览插图。把比例尺、标注与引线留在画外，内部排线不承担读数。",
+    "next": "以灯塔剪影嵌入海港街巷",
+    "probe": "缩至 160 像素高度看主体能否辨认，再放大检查至少两处转折是否自然共线。",
+    "core": "单色干墨与纸白形成两个观看尺度。主轮廓远看可辨，近看转为微缩场景，用交叉排线和断线控制明暗。",
+    "coreEn": "Use dry monochrome ink and paper white at two scales. A clear distant silhouette resolves into a miniature scene through broken strokes and crosshatching.",
+    "palette": [
+      "#FBF7F3",
+      "#D6D1C9",
+      "#A7A49B",
+      "#6C6763",
+      "#332F2C"
+    ]
+  },
+  "SC-0004": {
+    "tag": "展览海报",
+    "subject": "观看实验室 / SEEING LAB",
+    "use": "展览主视觉、双语活动、专题入口",
+    "phrase": "把最醒目的区域留给信息",
+    "insight": "左侧裁切大字建立方向，右侧杏桃圆承接展期和地点。白眼、橙瞳和细轨道把明亮色块串在黑底上。",
+    "caveat": "右上标题偏重，黑边略窄。左下斜排的开幕时间容易随装饰被裁掉。样张日期与地点是演示文案。",
+    "replace": "替换活动名称、日期、地点、标志与全部文案。跨界时将眼球换成新主题的标志形。",
+    "chart": "用大色块划分标题与注释，正文区保持安静。装饰色避开数据图例，所有必读字段完整入版。",
+    "next": "城市声音节的双语节目单",
+    "probe": "换用长地址和窄幅版，逐字核对中英文名称、日期、开幕时间与地点。",
+    "core": "以黑底承托高彩硬边色面，大块浅杏色留给文字。用尺度跳跃、局部裁切和细轨道组织新主题符号，信息字完整。",
+    "coreEn": "Layer saturated hard-edged forms on black. Reserve pale apricot for text. Use bold scale shifts, cropped ornament and thin orbits around a new motif. Keep essential text intact.",
+    "palette": [
+      "#010101",
+      "#FDC188",
+      "#0189FC",
+      "#64F945",
+      "#FB7A03",
+      "#FC05FD"
+    ]
+  },
+  "SC-0005": {
+    "tag": "角色肖像",
+    "subject": "蜜黄色角色的复古印刷特写",
+    "use": "品牌角色、头像、单体产品插画",
+    "phrase": "用最少的形状留住表情",
+    "insight": "暖纸上用少量弧形色块裁出半身，细砂纹随叠色变化。眼口形成第一焦点，浅腹作为第二层形状。风格参考与角色参考来自两张图。",
+    "caveat": "暖黄偏亮，底部深棕面积不足，头顶偏低。黄身、绿眼圈、浅腹斑属于这次角色设定。",
+    "replace": "分开记录角色身份和风格来源。优先保留新角色的轮廓与识别色，再安排暖纸、压暗和颗粒。",
+    "chart": "只在插画色块内部加细粒；图符数量、边缘、文字和图例保持干净。",
+    "next": "靛蓝色方形邮差机器人半身像",
+    "probe": "先关闭颗粒检查眼口、剪影与头顶留白，再打开颗粒检查小尺寸是否仍然清楚。",
+    "core": "暖纸上用少量无描边色块塑形，底部以较深墨色压重，把对比集中在识别焦点。细颗粒贴合叠印区域，主体颜色随新设定。",
+    "coreEn": "Build the new subject from a few unoutlined shapes on warm paper. Ground the base with darker ink and focus contrast on identifying features. Add fine grain inside overprints and respect the new identity colors.",
+    "palette": [
+      "#F3EADA",
+      "#F7D599",
+      "#FAB816",
+      "#A75B07",
+      "#77751A",
+      "#391E0C"
+    ]
+  },
+  "SC-0006": {
+    "tag": "群像叙事",
+    "subject": "临江书市",
+    "use": "历史场景、长卷导览、流程叙事",
+    "phrase": "让视线在多个故事间移动",
+    "insight": "把《山海群仙赴瑶池》的群组组织转到书市。暖赭底、细褐线和低饱和青绿贯穿近中远景，零星朱红接力引导视线。",
+    "caveat": "树下摊位与舟船细节丰富，远景人物偏稀，左上树冠压过次要群组。绢本描述只表示可见外观。",
+    "replace": "按新故事安排人物、活动与空间路径。神仙、河岸、树冠、书摊和舟船都可移除。",
+    "chart": "用于叙事导览和场景注释。另设清晰的节点编号与引线，画中人物数量不直接代表统计值。",
+    "next": "山间驿站的制茶、装箱与出发",
+    "probe": "去掉水岸，用道路串联近中远三组活动，检查朱红焦点是否分散、树冠是否抢眼。",
+    "core": "暖赭金底上用细褐线统一多组场景，低饱和青绿辅助，以分散的小面积朱红引导视线。让近中远层次沿新路径展开。",
+    "coreEn": "Unify groups with fine brown contours on warm ochre gold. Use muted blue-green and distributed vermilion accents to guide the eye through near, middle and distant layers along a new route.",
+    "palette": [
+      "#C59868",
+      "#B68859",
+      "#796549",
+      "#584837",
+      "#55533D",
+      "#9E4021"
+    ]
+  }
+}

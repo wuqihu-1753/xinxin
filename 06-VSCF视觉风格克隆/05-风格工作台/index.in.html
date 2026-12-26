@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: blob: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>风格工作台 · VSCF</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#gallery" aria-label="VSCF 风格工作台首页"><svg width="38" height="35" viewBox="0 0 38 35" aria-hidden="true"><path d="M1 2h7l11 28H12zM11 2h7l6 16-3.5 9zM21 2h7l-3.5 10z" fill="currentColor"/><circle cx="32.5" cy="26" r="4.5" fill="var(--red)"/></svg>VSCF</a>
+<span class="brand">视觉风格克隆</span>
+<nav aria-label="主导航"><a href="#gallery">风格图鉴</a><a href="#compare">双案对照</a><a href="#studio">迁移工坊</a></nav>
+<span class="offline"><i></i> 仅本地运行</span>
+</div></header>
+<main class="wrap" id="main"></main>
+<footer class="wrap"><span>吴启虎　/　VSCF 视觉风格研究</span><span>图像为归档验证图。作者、出处及公开使用授权请逐案核实。</span></footer>
+<dialog id="viewer" aria-label="查看图像"><button class="close" aria-label="关闭大图">×</button><img alt=""><p></p></dialog>
+<div role="status" id="toast" hidden></div>
+<noscript>请在允许 JavaScript 的本地浏览器中打开工作台。</noscript>
+<script type="application/json" id="catalog">/*DATA*/</script>
+<script>/*CODE*/</script>
+</body>
+</html>

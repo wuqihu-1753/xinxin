@@ -36,9 +36,9 @@
 <label>标题<input type="text" maxlength="60" id="title"></label>
 <label class="data" hidden>单位<input type="text" maxlength="20" id="unit"></label>
 <label>来源说明<input type="text" id="source" maxlength="160"></label>
-<label>配色<select id="theme"></select></label></section>
+<label>配色预设<select id="theme"></select></label><button id="editPalette" class="palette-open">自定义与混合配色</button></section>
 </aside>
-<article><div class="tools"><span id="stats"></span><span class="grow"></span><button class="data" id="compare" hidden>对比方案</button><button id="png">导出 PNG</button><button id="print">打印 / PDF</button></div>
+<article><div class="tools"><span id="stats"></span><span class="grow"></span><button class="palette-open" id="paletteOpen"><span id="themeStrip"></span>自由配色</button><button class="data" id="compare" hidden>对比方案</button><button id="png">导出 PNG</button><button id="print">打印 / PDF</button></div>
 <div role="alert" id="error" hidden></div>
 <div id="stage"><div id="art"></div></div>
 <section class="notes"><h2>检查与回查</h2><div aria-live="polite" id="warnings"></div><div id="info" aria-live="polite"></div>

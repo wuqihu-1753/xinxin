@@ -1,6 +1,6 @@
 import {need,esc,prepare} from '../01-数据语义识别/table.mjs'
 import {chartTypes} from '../02-图形智能选型/choose.mjs'
-import {themes,blend,contrast} from '../04-视觉风格系统/themes.mjs'
+import {themeFor,paletteWarnings,blend,contrast} from '../04-视觉风格系统/themes.mjs'
 import {fit,scale,fmt,partition} from '../06-布局与几何计算/layout.mjs'
 
 export function canvas(t,title,subtitle,source,h=610){
@@ -26,11 +26,17 @@ export function canvas(t,title,subtitle,source,h=610){
 
 export function render(table,opts){
   const opt={theme:'editorial',kind:'bar',mode:'value',...opts}
-  const {kind,mode,x,y,other}=opt,t=themes[opt.theme]
-  need(Object.hasOwn(themes,opt.theme)&&Object.hasOwn(chartTypes,kind),'未知图形或配色')
+  const {kind,mode,x,y,other}=opt,t=themeFor(opt)
+  need(Object.hasOwn(chartTypes,kind),'未知图形')
   const {points:p,warnings}=prepare(table,opt)
   if(opt.unit&&opt.mode==='count')warnings.push('计数按记录行计算，请核对填入的单位。')
   const n=p.length, names=table.fields
+  if(opt.theme==='custom')warnings.push(...paletteWarnings(t))
+  const colors=t.series||[]
+  const byClass=colors.length&&['bar','column','lollipop','unit','ring','tile'].includes(kind)&&p.every(d=>d.v>=0)
+  const markColor=(i,fallback)=>byClass?colors[i%colors.length]:fallback
+  if(colors.length&&!byClass)warnings.push('当前图形或负值需要保留原编码，分类色未启用。')
+  if(byClass&&colors.length<n)warnings.push('分类色少于项目数，按显示顺序循环使用。')
   const cats=[...new Set(p.map(d=>d.label))],cols=[...new Set(p.map(d=>d.group))]
   const horizontal=['bar','lollipop','pair','unit'].includes(kind)
   const cap={scatter:800,line:80,column:16,heat:240,ring:10,tile:10}[kind]||40
@@ -61,12 +67,12 @@ export function render(table,opts){
     if(kind==='unit')txt(265,135,'● = 1',14,t.muted)
     else for(const v of new Set([min,0,max]))txt(sx(v),124,fmt(v),12,t.muted,'middle')
     p.forEach((d,i)=>{
-      const y=148+(i+.5)*step,x=sx(d.v),color=d.v<0?t.second:t.accent
+      const y=148+(i+.5)*step,x=sx(d.v),color=markColor(i,d.v<0?t.second:t.accent)
       open(d);rect(35,y-step*.47,925,step*.94,'transparent')
       txt(36,y+5,clipping(d.label,12),16)
       if(kind==='bar')rect(Math.min(x,sx(0)),y-9,Math.abs(x-sx(0)),18,color)
       if(kind==='lollipop'){line(sx(0),y,x,y,color,3);dot(x,y,7,color)}
-      if(kind==='unit')for(let j=0;j<d.v;j++)dot(268+j%50*11,y+(d.v>50?Math.floor(j/50)*11-5:0),4,t.accent)
+      if(kind==='unit')for(let j=0;j<d.v;j++)dot(268+j%50*11,y+(d.v>50?Math.floor(j/50)*11-5:0),4,color)
       if(kind==='pair'){
         const x2=sx(d.v2);line(x,y,x2,y,t.muted,3);dot(x,y,8,t.accent)
         push('<path d="M'+x2+' '+(y-6)+'l6 6 -6 6 -6 -6Z" fill="'+t.second+'" stroke="'+t.paper+'"/>')
@@ -90,7 +96,7 @@ export function render(table,opts){
       open(d)
       if(kind==='column'){
         const x=l+(i+.5)*step
-        rect(x-step*.32,Math.min(sy(0),sy(d.v)),step*.64,Math.abs(sy(d.v)-sy(0)),d.v<0?t.second:t.accent)
+        rect(x-step*.32,Math.min(sy(0),sy(d.v)),step*.64,Math.abs(sy(d.v)-sy(0)),markColor(i,d.v<0?t.second:t.accent))
         txt(x,sy(d.v)+(d.v<0?16:-9),fmt(d.v),Math.min(14,step/7),t.ink,'middle',700)
         txt(x,bottom+36,clipping(d.label,Math.max(2,(step-6)/14)),14,t.ink,'middle')
       }else dot(sx(d.xx),sy(d.v),kind==='line'?5:6,t.accent)
@@ -120,7 +126,7 @@ export function render(table,opts){
     let offset=0
     const tiles=kind==='tile'?partition(p,42,136,474,380):[]
     p.forEach((d,i)=>{
-      const frac=d.v/total,fill=blend(i%2?t.second:t.accent,t.paper,.13*Math.floor(i/2))
+      const frac=d.v/total,fill=markColor(i,blend(i%2?t.second:t.accent,t.paper,.13*Math.floor(i/2)))
       open(d)
       if(kind==='ring'){
         push('<circle cx="275" cy="325" r="145" fill="none" stroke="'+fill+'" stroke-width="70" pathLength="100" stroke-dasharray="'+frac*100+' '+(100-frac*100)+'" stroke-dashoffset="'+(-offset*100)+'" transform="rotate(-90 275 325)"/>')

@@ -63,10 +63,10 @@ export function library(){
 }
 export function outputs(){
   const samples=examples()
-  const files=['01-数据语义识别/table.mjs','02-图形智能选型/choose.mjs','04-视觉风格系统/themes.mjs','06-布局与几何计算/layout.mjs','07-SVG生成系统/draw.mjs','05-创意图形变体/compare.mjs','11-三维模型与空间编码/model.mjs','13-解剖图与引线布局/leaders.mjs']
+  const files=['01-数据语义识别/table.mjs','02-图形智能选型/choose.mjs','04-视觉风格系统/themes.mjs','04-视觉风格系统/palette-ui.js','06-布局与几何计算/layout.mjs','07-SVG生成系统/draw.mjs','05-创意图形变体/compare.mjs','11-三维模型与空间编码/model.mjs','13-解剖图与引线布局/leaders.mjs']
   const bundle=files.map(p=>read(p).replace(/^import .*$/gm,'').replace(/^export /gm,'')).join('\n')
   const code="'use strict';\n"+bundle+'\nconst samples='+JSON.stringify(samples).replaceAll('<','\\u003c')+';\nconst libraryData='+JSON.stringify(library()).replaceAll('<','\\u003c')+';\n'+read('09-动态与交互信息图形/app.js')
-  const html=read('09-动态与交互信息图形/shell.html').replace('/*CSS*/',()=>read('09-动态与交互信息图形/studio.css')).replace('/*BUNDLE*/',()=>code)
+  const html=read('09-动态与交互信息图形/shell.html').replace('/*CSS*/',()=>read('09-动态与交互信息图形/studio.css')+'\n'+read('04-视觉风格系统/palette.css')).replace('/*BUNDLE*/',()=>code)
   const s=samples.j10c
   return {'图形工作台.html':html,'10-真实案例验证/结构预览.svg':anatomy(s.cloud,s.labels,s.settings).svg+'\n',
     '10-真实案例验证/证据分布.svg':render(parse(samples.review.csv),samples.review.settings).svg+'\n'}

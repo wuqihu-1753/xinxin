@@ -1,6 +1,6 @@
 import {canvas} from '../07-SVG生成系统/draw.mjs'
 import {project} from '../11-三维模型与空间编码/model.mjs'
-import {themes} from '../04-视觉风格系统/themes.mjs'
+import {themeFor,paletteWarnings} from '../04-视觉风格系统/themes.mjs'
 import {need} from '../01-数据语义识别/table.mjs'
 import {fit} from '../06-布局与几何计算/layout.mjs'
 
@@ -36,8 +36,7 @@ export function layout(points){
 }
 
 export function anatomy(model,labels=[],opt={}){
-  const t=themes[opt.theme||'editorial']
-  need(!!t&&Object.hasOwn(themes,opt.theme||'editorial'),'主题无效')
+  const t=themeFor(opt)
   const {plan,crossings}=layout(project(model,opt.angle??26,opt.tilt??37))
   const title=opt.title||'模型分组索引'
   const c=canvas(t,title,plan.length+' 组  /  正交投影    ·    连线取组内近中心样点，部分组可能重叠',opt.source||'课程模型采样，仅用于图形定位，不代表工程测量。',663)
@@ -61,5 +60,5 @@ export function anatomy(model,labels=[],opt={}){
     txt(x+41,p.ly+5,fit(d.name,9),15,active?t.paper:t.ink,'start',active?700:500)
     end()
   })
-  return {svg:c.finish(),points:plan,desc,rows,crossings,warnings:[crossings+' 处引线内部交叉。请人工检查遮挡、端点和组名。'],height:663}
+  return {svg:c.finish(),points:plan,desc,rows,crossings,warnings:[...(opt.theme==='custom'?paletteWarnings(t):[]),crossings+' 处引线内部交叉。请人工检查遮挡、端点和组名。'],height:663}
 }

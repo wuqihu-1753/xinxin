@@ -1,9 +1,30 @@
 const el=id=>document.getElementById(id)
 const options=(id,entries)=>el(id).replaceChildren(...entries.map(([value,label])=>new Option(label,value)))
 const values=['kind','mode','x','y','other','theme','title','unit','source','angle','tilt','focus']
-const params=()=>Object.fromEntries([...values.map(k=>[k,['x','y','other','angle','tilt'].includes(k)?Number(el(k).value):el(k).value]),['sort',el('sort').checked]])
+let customPalette=null
+function params(){
+  const opt=Object.fromEntries(values.map(k=>[k,['x','y','other','angle','tilt'].includes(k)?Number(el(k).value):el(k).value]))
+  opt.sort=el('sort').checked
+  if(opt.theme==='custom')opt.palette=customPalette
+  return opt
+}
 let model=null,labels=[],table=null,raw='',result=null,paired=false,last=''
-options('theme',Object.entries(themes).map(([id,t])=>[id,t.name]))
+options('theme',Object.entries(themes).map(([id,t])=>[id,t.name]).concat([['custom','＋ 自定义配色']]))
+function rememberPalette(t){
+  customPalette=validPalette(t)
+  el('theme').querySelector('[value=custom]').textContent='自定义 · '+customPalette.name
+}
+function editTheme(){
+  openPalette({
+    initial:themeFor(params()),
+    preview:palette=>{
+      const opt={...params(),theme:'custom',palette}
+      return model?anatomy(model,labels,opt).svg:paired?board(table,opt):render(table,opt).svg
+    },
+    onApply:t=>{rememberPalette(t);el('theme').value='custom';draw()}
+  })
+}
+el('editPalette').onclick=el('paletteOpen').onclick=editTheme
 options('kind',Object.entries(chartTypes))
 options('sample',Object.entries(samples).map(([id,s])=>[id,s.name]).concat([['custom','自定义文件']]))
 function set(o){
@@ -25,6 +46,9 @@ function renderTable(indices){
 function draw(){
   try{
     const opt=params()
+    const t=themeFor(opt)
+    el('theme').dataset.previous=opt.theme
+    el('themeStrip').style.background='linear-gradient(to right,'+[t.paper,t.ink,t.accent,t.second].map((c,i)=>c+' '+i*25+'% '+(i+1)*25+'%').join(',')+')'
     el('yl').hidden=opt.mode==='count'
     el('third').hidden=!['pair','heat'].includes(opt.kind)
     el('thirdName').textContent=opt.kind==='heat'?'矩阵列分类':'第二数值'
@@ -55,6 +79,9 @@ function load(input,id='custom'){
   if(cloud)project(cloud)
   if(settings===null||typeof settings!=='object')throw Error('方案缺少有效设置')
   const parsed=cloud?null:parse(csv)
+  if(settings.theme==='custom')rememberPalette(settings.palette)
+  else if(settings.theme!==undefined)themeFor(settings)
+  const activeTheme=el('theme').value||'editorial'
   model=cloud||null;labels=id==='j10c'?samples.j10c.labels:[];table=parsed;paired=false
   el('modelBtn').setAttribute('aria-pressed',!!model);el('chartBtn').setAttribute('aria-pressed',!model)
   el('sample').value=id;raw=csv||'';el('paste').value=raw
@@ -62,13 +89,13 @@ function load(input,id='custom'){
   for(const node of document.querySelectorAll('.space'))node.hidden=!model
   if(model){
     options('focus',[['','全部分组'],...model.groups.map(g=>{const d=labels.find(l=>l.id===g.id);return [g.id,d?d.no+'  '+d.name:g.id]})])
-    set({angle:26,tilt:37,focus:'',theme:'editorial',title:'三维模型分组',source:'归一化模型采样 · 请人工检查图注',...settings})
+    set({angle:26,tilt:37,focus:'',theme:activeTheme,title:'三维模型分组',source:'归一化模型采样 · 请人工检查图注',...settings})
   }else{
     const fields=table.fields.map((s,i)=>[i,s])
     for(const k of ['x','y','other'])options(k,fields)
     const rec=suggest(table)
     el('reason').textContent=rec.reason+' '+table.profile.map(d=>d.name+'（'+d.unique+' 个不同值，缺 '+d.missing+'）').join('、')
-    set({title:'',unit:'',source:'',theme:'editorial',...rec,other:fields.find(([i])=>i!==rec.x&&i!==rec.y)?.[0]??0,...settings})
+    set({title:'',unit:'',source:'',theme:activeTheme,...rec,other:fields.find(([i])=>i!==rec.x&&i!==rec.y)?.[0]??0,...settings})
     renderTable()
   }
   draw()
@@ -79,10 +106,16 @@ el('stage').scrollLeft=0
 el('modelBtn').onclick=()=>preset('j10c')
 el('chartBtn').onclick=()=>preset('case')
 el('sample').onchange=()=>preset(el('sample').value)
-el('reset').onclick=()=>preset(last==='custom'?(model?'j10c':'case'):last)
+el('reset').onclick=()=>{el('theme').value='editorial';preset(last==='custom'?(model?'j10c':'case'):last)}
 el('suggest').onclick=()=>{paired=false;set(suggest(table));draw()}
 el('compare').onclick=()=>{paired=!paired;draw()}
-for(const id of [...values,'sort'])el(id).oninput=()=>{if(['kind','mode','x','y','other'].includes(id))paired=false;draw()}
+for(const id of [...values,'sort'])el(id).oninput=()=>{
+  if(['kind','mode','x','y','other'].includes(id))paired=false
+  if(id==='theme'&&el('theme').value==='custom'&&!customPalette){
+    el('theme').value=el('theme').dataset.previous||'editorial';editTheme();return
+  }
+  draw()
+}
 el('apply').onclick=()=>{try{load({csv:el('paste').value});last='custom'}catch(e){fail(e)}}
 el('open').onclick=()=>el('file').click()
 el('file').onchange=async e=>{
