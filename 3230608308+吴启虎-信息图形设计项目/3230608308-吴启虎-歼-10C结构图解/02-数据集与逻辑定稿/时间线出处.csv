@@ -1,0 +1,5 @@
+﻿event_id,展示日期,精度,图面短题,图面文字,来源键,日期依据
+EVT-001,2017-07-30,日,建军九十周年阅兵,歼-10C 首次公开亮相,SRC-003+M,https://military.cctv.com/2025/03/23/ARTIhBJ4g3KjFFJg4PnYWwpg250323.shtml
+EVT-002,2018-04-16,日,空军发布消息,歼-10C 开始担负战斗值班任务,SRC-004,https://www.xinhuanet.com/politics/2018-04/16/c_1122690199.htm
+EVT-003,2023-03,月,八一飞行表演队,正式换装歼-10C 表演机,SRC-008,https://www.xinhuanet.com/2023-07/26/c_1129769557.htm
+EVT-004,2023-07-26,日,长春航空展,换装后首次在国内公开亮相,SRC-008,https://www.xinhuanet.com/2023-07/26/c_1129769557.htm
